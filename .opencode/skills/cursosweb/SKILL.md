@@ -93,7 +93,7 @@ Texto aceita só `**negrito**` e `` `código` ``; **sem HTML** e sem itálico. `
 
 - Escape todo texto do catálogo em `innerHTML` com `UI.escapar`/`UI.formatarTexto`; proibido `eval`, HTML cru e `document.write`.
 - Sem dependências novas; externo apenas Google Fonts e YouTube (`youtube-nocookie.com`).
-- Reutilize tokens CSS (`--primaria`, `--texto`, `--borda`, `--raio`…) e classes (`.botao*`, `.card-trilha`, `.barra`, `.tag`, `.selo*`, `.chip`). Não crie sistema visual paralelo nem edite CSS para resolver problema de dado.
+- Reutilize tokens CSS (`--primaria`, `--texto`, `--borda`, `--raio-*`, `--texto-*`, `--esp-*`) e classes (`.botao*`, `.card-trilha`, `.barra`, `.tag`, `.selo*`, `.chip`). Não crie sistema visual paralelo nem edite CSS para resolver problema de dado.
 - Cards são gerados em `app.js`; não crie markup de card no HTML.
 - Ícones: `compass, layout, server, terminal, shield, database, play, book, check, arrow-right, arrow-left, search, external, clock, sparkles, git-branch, users, layers, target` via `UI.icone(nome)` ou `data-icone`.
 - Tom direto e didático, PT-BR, sem emojis; explique siglas na primeira aparição.
