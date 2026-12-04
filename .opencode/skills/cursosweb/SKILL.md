@@ -42,7 +42,7 @@ node -e "global.window=global; require('./assets/js/data.js'); console.log(windo
 meta: { nome, versao, descricao, storageKey: "cursosweb:progresso:v1", atualizadoEm }
 categoria: { id, nome, descricao?, cor }
 trilha: { id, titulo, subtitulo?, descricao, categoriaId, nivel: "Iniciante"|"Intermediário"|"Avançado",
-          icone, destaque: bool, tags: [2–6], modulos: [≥1] }
+          icone, imagem?, destaque: bool, tags: [2–6], modulos: [≥1] }
 modulo: { id, titulo, descricao?, aulas: [≥1] }
 aula: {
   id, titulo, tipo: "video"|"playlist"|"conceito",
@@ -80,7 +80,7 @@ Texto aceita só `**negrito**` e `` `código` ``; **sem HTML** e sem itálico. `
 
 ## Receitas
 
-- **Trilha:** objeto completo em `trilhas`, com categoria válida, ícone existente e ≥1 módulo; home e filtros se atualizam sozinhos. `destaque: true` → selo "Comece aqui".
+- **Trilha:** objeto completo em `trilhas`, com categoria válida, ícone existente e ≥1 módulo; home e filtros se atualizam sozinhos. `destaque: true` → selo "Comece aqui". `imagem` opcional aponta para um SVG em `assets/img/trilhas/` e vira o banner do card.
 - **Módulo:** inserir em `modulos`; a ordem do array define numeração e progresso.
 - **Vídeo:** `tipo:"video"`, `youtubeId` extraído de `youtu.be/ID`, `watch?v=ID`, `shorts/ID` ou `embed/ID`; `url` original e `canal`.
 - **Playlist:** `tipo:"playlist"`, `playlistId` = valor de `list=`, `url` completa; sem `youtubeId`.
@@ -93,7 +93,7 @@ Texto aceita só `**negrito**` e `` `código` ``; **sem HTML** e sem itálico. `
 
 - Escape todo texto do catálogo em `innerHTML` com `UI.escapar`/`UI.formatarTexto`; proibido `eval`, HTML cru e `document.write`.
 - Sem dependências novas; externo apenas Google Fonts e YouTube (`youtube-nocookie.com`).
-- Reutilize tokens CSS (`--primaria`, `--texto`, `--borda`, `--raio`…) e classes (`.botao*`, `.card-trilha`, `.barra`, `.tag`, `.selo*`, `.chip`). Não crie sistema visual paralelo nem edite CSS para resolver problema de dado.
+- Reutilize tokens CSS (`--primaria`, `--texto`, `--borda`, `--raio-*`, `--texto-*`, `--esp-*`) e classes (`.botao*`, `.card-trilha`, `.barra`, `.tag`, `.selo*`, `.chip`). Não crie sistema visual paralelo nem edite CSS para resolver problema de dado.
 - Cards são gerados em `app.js`; não crie markup de card no HTML.
 - Ícones: `compass, layout, server, terminal, shield, database, play, book, check, arrow-right, arrow-left, search, external, clock, sparkles, git-branch, users, layers, target` via `UI.icone(nome)` ou `data-icone`.
 - Tom direto e didático, PT-BR, sem emojis; explique siglas na primeira aparição.
@@ -113,7 +113,7 @@ Texto aceita só `**negrito**` e `` `código` ``; **sem HTML** e sem itálico. `
 - [ ] `CURSOS_WEB.validar()` → `[]`; console limpo.
 - [ ] Home: contagem, cards, busca, filtros de categoria/tecnologia e estado vazio.
 - [ ] Progresso: marcar/desmarcar, recarregar, barras e "Continue de onde parou".
-- [ ] Trilha: player/playlist/conceito, "Abrir no YouTube", próxima aula e deep link.
+- [ ] Trilha: player/playlist/conceito, "Aula X de Y", "Abrir no YouTube", próxima aula, atalho de módulos no mobile e deep link.
 - [ ] Mobile ~390px e desktop ~1000–1280px sem overflow.
 - [ ] Sem placeholder ou link quebrado; README/skill atualizados se a arquitetura mudou.
 

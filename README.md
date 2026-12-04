@@ -50,6 +50,8 @@ cursosWeb/
 │  ├─ favicon.svg
 │  ├─ css/
 │  │  └─ styles.css
+│  ├─ img/
+│  │  └─ trilhas/              # Ilustrações SVG dos cards
 │  └─ js/
 │     ├─ data.js               # Catálogo + helpers + validação
 │     ├─ progresso.js          # localStorage e cálculos de progresso

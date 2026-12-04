@@ -82,16 +82,46 @@
     if (concluida) rotuloCta = "Revisar trilha";
     else if (iniciada) rotuloCta = "Continuar trilha";
 
+    const statusProgresso = concluida
+      ? "trilha concluída"
+      : iniciada
+        ? `${progresso.percentual}% concluído`
+        : "ainda não iniciada";
+
     const tagsHtml = tagsVisiveis
       .map((tag) => `<span class="tag">${UI.escapar(tag)}</span>`)
       .join("");
     const maisTags =
       tagsRestantes > 0 ? `<span class="tag tag-mais">+${tagsRestantes}</span>` : "";
 
+    const imagem = typeof trilha.imagem === "string" ? trilha.imagem.trim() : "";
+    const nivel = UI.escapar(trilha.nivel || "Livre");
+
+    const midiaHtml = imagem
+      ? `<span class="card-midia">
+        <img
+          class="card-imagem"
+          src="${UI.escapar(imagem)}"
+          alt=""
+          width="640"
+          height="260"
+          loading="lazy"
+          decoding="async"
+        >
+        <span class="card-nivel">${nivel}</span>
+      </span>`
+      : `<div class="card-topo">
+        <span class="card-icone">${UI.icone(trilha.icone || "book")}</span>
+        <span class="card-nivel">${nivel}</span>
+      </div>`;
+
     const link = `trilha.html?id=${encodeURIComponent(trilha.id)}`;
 
     const card = document.createElement("a");
-    card.className = "card-trilha" + (concluida ? " card-concluida" : "");
+    card.className =
+      "card-trilha" +
+      (concluida ? " card-concluida" : "") +
+      (imagem ? " card-com-imagem" : "");
     card.href = link;
     card.style.setProperty("--cor", cor);
     card.dataset.categoria = trilha.categoriaId;
@@ -99,35 +129,38 @@
     card.dataset.busca = textoBusca(trilha);
     card.setAttribute(
       "aria-label",
-      `${trilha.titulo} — ${progresso.percentual}% concluído — ${rotuloCta}`
+      `${trilha.titulo} — ${statusProgresso} — ${rotuloCta}`
     );
 
     card.innerHTML = `
-      <div class="card-topo">
-        <span class="card-icone">${UI.icone(trilha.icone || "book")}</span>
-        <div class="card-selos">
-          ${trilha.destaque ? '<span class="selo-destaque">Comece aqui</span>' : ""}
-          <span class="card-nivel">${UI.escapar(trilha.nivel || "Livre")}</span>
+      ${midiaHtml}
+
+      <div class="card-conteudo">
+        <div class="card-eyebrow">
+          <span class="card-categoria">${UI.escapar(categoria ? categoria.nome : "Trilha")}</span>
+          ${trilha.destaque ? '<span class="selo selo-destaque">Comece aqui</span>' : ""}
         </div>
-      </div>
+        <h3>${UI.escapar(trilha.titulo)}</h3>
+        <p class="card-descricao">${UI.escapar(trilha.descricao)}</p>
 
-      <span class="card-categoria">${UI.escapar(categoria ? categoria.nome : "Trilha")}</span>
-      <h3>${UI.escapar(trilha.titulo)}</h3>
-      <p class="card-descricao">${UI.escapar(trilha.descricao)}</p>
+        <div class="tags card-tags">${tagsHtml}${maisTags}</div>
 
-      <div class="tags card-tags">${tagsHtml}${maisTags}</div>
+        ${
+          iniciada
+            ? `<div class="card-progresso">
+          <div class="card-progresso-topo">
+            <span>${concluida ? "Trilha concluída" : "Seu progresso"}</span>
+            <strong>${progresso.percentual}%</strong>
+          </div>
+          <div class="barra" aria-hidden="true"><span style="width: ${progresso.percentual}%"></span></div>
+        </div>`
+            : ""
+        }
 
-      <div class="card-progresso">
-        <div class="card-progresso-topo">
-          <span>${concluida ? "Trilha concluída" : "Seu progresso"}</span>
-          <strong>${progresso.percentual}%</strong>
+        <div class="card-rodape">
+          <span class="card-meta">${trilha.modulos.length} módulos · ${totalAulas} aulas</span>
+          <span class="card-cta">${rotuloCta} ${UI.icone("arrow-right", "icone-pequeno")}</span>
         </div>
-        <div class="barra" aria-hidden="true"><span style="width: ${progresso.percentual}%"></span></div>
-      </div>
-
-      <div class="card-rodape">
-        <span class="card-meta">${trilha.modulos.length} módulos · ${totalAulas} aulas</span>
-        <span class="card-cta">${rotuloCta} ${UI.icone("arrow-right", "icone-pequeno")}</span>
       </div>
     `;
 
@@ -234,14 +267,32 @@
     const progresso = Progresso.progressoGeral(dados.trilhas);
     const anel = document.getElementById("anel-geral");
     const percentual = document.getElementById("pct-geral");
+    const rotulo = document.getElementById("rotulo-geral");
+    const titulo = document.getElementById("titulo-geral");
     const texto = document.getElementById("texto-geral");
     const barra = document.getElementById("barra-geral");
+    const areaBarra = document.getElementById("area-barra-geral");
+    const micro = document.getElementById("micro-geral");
+    const iconeVazio = document.getElementById("icone-geral");
+    const semProgresso = progresso.total > 0 && progresso.concluidas === 0;
 
+    anel.classList.toggle("anel-progresso--vazio", semProgresso);
     anel.style.setProperty("--p", progresso.percentual);
+    percentual.hidden = semProgresso;
+    iconeVazio.hidden = !semProgresso;
+    areaBarra.hidden = semProgresso;
+    rotulo.textContent = semProgresso ? "início" : "concluído";
+    titulo.textContent = semProgresso ? "Comece por aqui" : "Seu progresso";
+    micro.textContent = semProgresso
+      ? "Seu avanço aparece aqui depois da primeira aula."
+      : "Salvo automaticamente neste navegador.";
+
     percentual.textContent = `${progresso.percentual}%`;
     barra.style.width = `${progresso.percentual}%`;
 
-    if (progresso.total === 0) {
+    if (semProgresso) {
+      texto.textContent = "Comece pelos fundamentos e siga no seu ritmo.";
+    } else if (progresso.total === 0) {
       texto.textContent = "Nenhuma aula cadastrada ainda.";
     } else if (progresso.percentual === 100) {
       texto.textContent = `Todas as ${progresso.total} aulas concluídas. Excelente!`;
