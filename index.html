@@ -25,7 +25,7 @@
       <nav class="topo-nav" aria-label="Navegação principal">
         <a href="#trilhas">Trilhas</a>
         <a href="#como-funciona">Como funciona</a>
-        <a class="botao botao-pequeno botao-primario" href="trilha.html?id=fundamentos">Começar agora</a>
+        <a class="botao botao-pequeno botao-secundario" href="trilha.html?id=fundamentos">Começar agora</a>
       </nav>
     </div>
   </header>
@@ -71,20 +71,21 @@
           </ul>
         </div>
 
-        <aside class="hero-progresso" aria-label="Seu progresso geral">
+        <aside class="hero-progresso" id="hero-progresso" aria-label="Seu progresso geral">
           <div class="anel-progresso" id="anel-geral" style="--p: 0">
             <div class="anel-interno">
+              <span class="anel-vazio-icone" id="icone-geral" data-icone="compass" aria-hidden="true" hidden></span>
               <strong id="pct-geral">0%</strong>
-              <span>concluído</span>
+              <span id="rotulo-geral">concluído</span>
             </div>
           </div>
 
-          <h2>Seu progresso</h2>
+          <h2 id="titulo-geral">Seu progresso</h2>
           <p id="texto-geral">0 de 23 aulas concluídas</p>
-          <div class="barra barra-clara" aria-hidden="true">
+          <div class="barra barra-clara" id="area-barra-geral" aria-hidden="true">
             <span id="barra-geral" style="width: 0%"></span>
           </div>
-          <p class="micro">Salvo automaticamente neste navegador.</p>
+          <p class="micro" id="micro-geral">Salvo automaticamente neste navegador.</p>
         </aside>
       </div>
     </section>
