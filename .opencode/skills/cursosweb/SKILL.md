@@ -42,7 +42,7 @@ node -e "global.window=global; require('./assets/js/data.js'); console.log(windo
 meta: { nome, versao, descricao, storageKey: "cursosweb:progresso:v1", atualizadoEm }
 categoria: { id, nome, descricao?, cor }
 trilha: { id, titulo, subtitulo?, descricao, categoriaId, nivel: "Iniciante"|"Intermediário"|"Avançado",
-          icone, destaque: bool, tags: [2–6], modulos: [≥1] }
+          icone, imagem?, destaque: bool, tags: [2–6], modulos: [≥1] }
 modulo: { id, titulo, descricao?, aulas: [≥1] }
 aula: {
   id, titulo, tipo: "video"|"playlist"|"conceito",
@@ -80,7 +80,7 @@ Texto aceita só `**negrito**` e `` `código` ``; **sem HTML** e sem itálico. `
 
 ## Receitas
 
-- **Trilha:** objeto completo em `trilhas`, com categoria válida, ícone existente e ≥1 módulo; home e filtros se atualizam sozinhos. `destaque: true` → selo "Comece aqui".
+- **Trilha:** objeto completo em `trilhas`, com categoria válida, ícone existente e ≥1 módulo; home e filtros se atualizam sozinhos. `destaque: true` → selo "Comece aqui". `imagem` opcional aponta para um SVG em `assets/img/trilhas/` e vira o banner do card.
 - **Módulo:** inserir em `modulos`; a ordem do array define numeração e progresso.
 - **Vídeo:** `tipo:"video"`, `youtubeId` extraído de `youtu.be/ID`, `watch?v=ID`, `shorts/ID` ou `embed/ID`; `url` original e `canal`.
 - **Playlist:** `tipo:"playlist"`, `playlistId` = valor de `list=`, `url` completa; sem `youtubeId`.

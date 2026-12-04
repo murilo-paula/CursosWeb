@@ -77,6 +77,7 @@ window.CURSOS_WEB = {
       categoriaId: "fundamentos",
       nivel: "Iniciante",
       icone: "compass",
+      imagem: "assets/img/trilhas/fundamentos.svg",
       destaque: true,
       tags: ["HTML", "CSS", "Git", "GitHub", "HTTP", "IA"],
       modulos: [
@@ -324,6 +325,7 @@ window.CURSOS_WEB = {
       categoriaId: "frontend",
       nivel: "Intermediário",
       icone: "layout",
+      imagem: "assets/img/trilhas/frontend.svg",
       destaque: false,
       tags: ["React", "Tailwind CSS", "Componentes", "CSS"],
       modulos: [
@@ -378,6 +380,7 @@ window.CURSOS_WEB = {
       categoriaId: "backend",
       nivel: "Iniciante",
       icone: "server",
+      imagem: "assets/img/trilhas/backend-apis.svg",
       destaque: false,
       tags: ["API", "HTTP", "REST", "npm", "Back-end"],
       modulos: [
@@ -524,6 +527,7 @@ window.CURSOS_WEB = {
       categoriaId: "linguagens",
       nivel: "Intermediário",
       icone: "terminal",
+      imagem: "assets/img/trilhas/node-typescript.svg",
       destaque: false,
       tags: ["Node.js", "JavaScript", "TypeScript", "npm"],
       modulos: [
@@ -611,6 +615,7 @@ window.CURSOS_WEB = {
       categoriaId: "qualidade",
       nivel: "Avançado",
       icone: "shield",
+      imagem: "assets/img/trilhas/nestjs-qualidade.svg",
       destaque: false,
       tags: ["NestJS", "Testes", "Segurança", "TypeScript"],
       modulos: [
@@ -758,6 +763,7 @@ window.CURSOS_WEB = {
       categoriaId: "dados",
       nivel: "Intermediário",
       icone: "database",
+      imagem: "assets/img/trilhas/dados-orm.svg",
       destaque: false,
       tags: ["SQL", "PostgreSQL", "MySQL", "Prisma", "ORM"],
       modulos: [
@@ -880,6 +886,12 @@ window.CURSOS_WEB = {
       trailIds.add(trilha.id);
 
       if (!trilha.titulo) problemas.push(`${ondeTrilha}: falta o campo "titulo".`);
+      if (
+        trilha.imagem != null &&
+        (typeof trilha.imagem !== "string" || !trilha.imagem.startsWith("assets/img/trilhas/"))
+      ) {
+        problemas.push(`${ondeTrilha}: "imagem" deve apontar para assets/img/trilhas/.`);
+      }
       if (!categorias.has(trilha.categoriaId)) {
         problemas.push(`${ondeTrilha}: categoriaId "${trilha.categoriaId}" não existe em categorias.`);
       }
