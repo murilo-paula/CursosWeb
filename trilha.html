@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Trilha de cursos gratuitos do Cursos Web: assista às aulas, leia os conceitos e acompanhe seu progresso.">
+  <meta name="theme-color" content="#4f46e5">
+  <title>Trilha — Cursos Web</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="pagina-trilha">
+  <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo">
+    <div class="container topo-interno">
+      <a class="marca" href="index.html" aria-label="Cursos Web — início">
+        <span class="marca-icone" aria-hidden="true">&lt;/&gt;</span>
+        <span class="marca-texto">cursos<span>web</span></span>
+      </a>
+
+      <nav class="topo-nav" aria-label="Navegação principal">
+        <a href="index.html">Início</a>
+        <a href="index.html#trilhas">Todas as trilhas</a>
+        <a class="botao botao-pequeno botao-secundario" href="index.html#trilhas">
+          <span data-icone="arrow-left" aria-hidden="true"></span>
+          Catálogo
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="curso-hero" id="curso-hero" hidden>
+      <div class="container">
+        <nav class="migalhas" aria-label="Você está aqui">
+          <a href="index.html">Início</a>
+          <span aria-hidden="true">/</span>
+          <a href="index.html#trilhas">Trilhas</a>
+          <span aria-hidden="true">/</span>
+          <span id="migalha-atual"></span>
+        </nav>
+
+        <div class="curso-hero-grade">
+          <div class="curso-identidade">
+            <span class="curso-icone" id="curso-icone" aria-hidden="true"></span>
+            <div class="curso-identidade-texto">
+              <div class="curso-selos">
+                <span class="selo" id="curso-categoria"></span>
+                <span class="selo selo-suave" id="curso-nivel"></span>
+                <span class="selo selo-destaque" id="curso-destaque" hidden>Comece aqui</span>
+              </div>
+              <h1 id="curso-titulo"></h1>
+              <p class="curso-descricao" id="curso-descricao"></p>
+              <div class="curso-meta" id="curso-meta"></div>
+              <div class="tags" id="curso-tags"></div>
+            </div>
+          </div>
+
+          <aside class="curso-progresso" aria-label="Progresso desta trilha">
+            <div class="curso-progresso-topo">
+              <span>Seu progresso</span>
+              <strong id="curso-pct">0%</strong>
+            </div>
+            <div class="barra" aria-hidden="true"><span id="curso-barra" style="width: 0%"></span></div>
+            <p id="curso-progresso-texto">0 de 0 aulas</p>
+            <p class="micro">Salvo automaticamente neste navegador.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="error-curso" id="erro-curso" hidden>
+      <div class="container">
+        <div class="error-curso-card">
+          <span class="error-icone" data-icone="compass" aria-hidden="true"></span>
+          <h1>Trilha não encontrada</h1>
+          <p>O endereço pode estar incompleto ou a trilha foi removida do catálogo.</p>
+          <a class="botao botao-primario" href="index.html#trilhas">
+            Voltar ao catálogo
+            <span data-icone="arrow-right" aria-hidden="true"></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <div class="container curso-layout" id="curso-layout" hidden>
+      <section class="aula-coluna">
+        <article class="aula-card">
+          <div class="midia" id="player-midia"></div>
+
+          <div class="aula-corpo">
+            <div class="aula-meta" id="aula-meta"></div>
+            <h2 id="aula-titulo"></h2>
+            <p class="aula-descricao" id="aula-descricao"></p>
+
+            <div class="conceito-conteudo" id="conceito-conteudo" hidden></div>
+
+            <div class="nota-aula" id="aula-nota" hidden>
+              <span data-icone="sparkles" aria-hidden="true"></span>
+              <p id="aula-nota-texto"></p>
+            </div>
+
+            <div class="aula-acoes">
+              <button class="botao botao-primario" id="btn-concluir" type="button"></button>
+              <a class="botao botao-secundario" id="link-youtube" href="#" target="_blank" rel="noopener noreferrer" hidden>
+                Abrir no YouTube
+                <span data-icone="external" aria-hidden="true"></span>
+              </a>
+              <button class="botao botao-fantasma" id="btn-proxima" type="button">
+                Próxima aula
+                <span data-icone="arrow-right" aria-hidden="true"></span>
+              </button>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <aside class="conteudo-coluna">
+        <div class="conteudo-card">
+          <div class="conteudo-topo">
+            <div>
+              <span class="olho">Conteúdo</span>
+              <h2>Módulos da trilha</h2>
+            </div>
+            <span class="contador-aulas" id="contador-aulas"></span>
+          </div>
+
+          <div class="lista-modulos" id="lista-modulos"></div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <p class="texto-oculto" id="status-aula" aria-live="polite"></p>
+
+  <footer class="rodape rodape-simples">
+    <div class="container rodape-interno">
+      <p>Progresso salvo neste navegador. Conteúdo gratuito do YouTube.</p>
+      <a href="index.html#trilhas">Ver todas as trilhas</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/progresso.js" defer></script>
+  <script src="assets/js/ui.js" defer></script>
+  <script src="assets/js/trilha.js" defer></script>
+</body>
+</html>

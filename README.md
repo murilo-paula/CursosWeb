@@ -1,27 +1,158 @@
-# CursosWeb
-# 📚 DevLearn — Plataforma de Cursos & Onboarding Dev
+# Cursos Web
 
-> Uma plataforma web gratuita e open-source projetada para organizar a jornada de estudos de desenvolvedores, transformando conteúdos pulverizados do YouTube em trilhas estruturadas de aprendizado.
+Plataforma estática de trilhas gratuitas para o onboarding e o estudo de desenvolvedores. A proposta é reunir conteúdo gratuito do YouTube em um caminho organizado, com aulas conceituais próprias, acompanhamento de progresso e uma navegação limpa — inspirada na experiência de Alura e Rocketseat, mas sem mensalidade.
 
----
+## O que está incluído
 
-## 💡 A Ideia do Projeto
+- **Página inicial** com visão geral, progresso geral, busca por texto, filtro por categoria e por tecnologia, cards de trilha e faixa “Continue de onde parou”.
+- **Página de trilha** com player embutido do YouTube, lista de módulos, aulas conceituais, marcação de aula concluída, progresso por módulo/trilha e navegação para a próxima aula.
+- **Progresso persistente** em `localStorage`, com chave versionada e deep links por aula (`trilha.html?id=...&aula=...`).
+- **Catálogo desacoplado** em JavaScript estruturado: trilhas → módulos → aulas → tags.
+- **Skill para outras IAs** em `.opencode/skills/cursosweb/SKILL.md`, documentando schema, convenções e regras para editar sem quebrar a navegação ou o progresso.
+- **Sem build, sem backend e sem dependências de npm.** Apenas HTML, CSS e JavaScript puro.
 
-Aprender programação na internet hoje é um desafio de **curadoria**, não de escassez. Existem milhares de cursos excelentes, playlists completas e aulas gratuitas no YouTube, mas o conteúdo costuma ser desorganizado, pulverizado e sem uma ordem cronológica clara.
+## Stack
 
-O **DevLearn** nasce para resolver esse problema:
+- HTML5 semântico
+- CSS moderno com variáveis, grid e responsividade
+- JavaScript puro (ES2019+) com IIFEs e globais controladas
+- YouTube embed via `youtube-nocookie.com`
+- `localStorage` para progresso
 
-1. **Estrutura de Plataforma Profissional:** Entrega uma experiência de navegação inspirada em plataformas pagas (como Alura ou Rocketseat), mas alimentada exclusivamente por conteúdos gratuitos.
-2. **Onboarding Descomplicado:** Serve como guia definitivo de estudos para novos desenvolvedores da equipe ou comunidade, eliminando a dúvida de *"o que devo estudar agora?"*.
-3. **Aprendizado Progressivo:** Conecta conceitos de base (Git, HTTP, HTML/CSS) até tecnologias avançadas de mercado (React, Node.js, TypeScript, NestJS, Prisma ORM e Testes).
+## Como rodar
 
----
-
-## 🎯 Como Funciona a Experiência
-
-A plataforma opera em 4 pilares simples para o aluno e para a equipe:
+O projeto fica em:
 
 ```text
-[ Trilha de Aprendizado ] ──► [ Aulas & Vídeos Embed ] ──► [ Progresso Salvo ] ──► [ IA Context Skill ]
-  Módulos organizados em        Vídeos do YouTube com         Acompanhamento por         Leitura e edição
-   ordem cronológica.            resumos e notas técnicas.      localStorage no browser.   automatizada por IAs.
+C:\Users\Notebook\Documents\cursosWeb
+```
+
+Recomendado: use um servidor local para que o `localStorage` tenha uma origem estável.
+
+```powershell
+cd C:\Users\Notebook\Documents\cursosWeb
+npx --yes serve . -l 4173
+```
+
+Abra **http://localhost:4173**.
+
+Também funciona abrir `index.html` diretamente no navegador. Nesse caso, o progresso fica associado à origem `file://`, que é diferente da origem do servidor local.
+
+## Estrutura
+
+```text
+cursosWeb/
+├─ index.html                  # Catálogo e página inicial
+├─ trilha.html                 # Player, módulos e aulas
+├─ README.md
+├─ SKILL.md                    # Atalho para a skill completa
+├─ assets/
+│  ├─ favicon.svg
+│  ├─ css/
+│  │  └─ styles.css
+│  └─ js/
+│     ├─ data.js               # Catálogo + helpers + validação
+│     ├─ progresso.js          # localStorage e cálculos de progresso
+│     ├─ ui.js                 # Ícones, escape, formatação e embeds
+│     ├─ app.js                # Página inicial
+│     └─ trilha.js             # Página da trilha
+└─ .opencode/
+   └─ skills/
+      └─ cursosweb/
+         └─ SKILL.md           # Skill de contexto para outras IAs
+```
+
+## Catálogo inicial
+
+| Trilha | Módulos | Aulas | Destaques |
+| --- | --- | --- | --- |
+| Fundamentos da Web | 4 | 5 | Playlist HTML/CSS do Guanabara, Git/GitHub, GitFlow, conteúdo sobre web/APIs/HTTP e IA |
+| Front-end na prática | 2 | 2 | React do zero e Tailwind CSS |
+| Back-end & APIs | 3 | 6 | Gerenciador de pacotes, API, HTTP, verbos, documentação e caminho de uma requisição |
+| Node.js & TypeScript | 2 | 5 | Node.js, playlists de JS/Node e TypeScript (aulas + playlist) |
+| NestJS, Testes & Segurança | 3 | 3 | NestJS, segurança e aula conceitual de testes unitário/integração/E2E |
+| Banco de Dados & ORM | 2 | 2 | Prisma ORM e curso de MySQL com nota sobre PostgreSQL/psql |
+
+Total inicial: **6 trilhas, 16 módulos e 23 aulas**.
+
+### Links cadastrados
+
+- Git & GitHub — https://youtu.be/pyM5QLS2h6M
+- GitFlow — https://youtu.be/394mc6PV8t8
+- React do zero — https://youtu.be/ttfRRdONvxM
+- Tailwind CSS — https://youtu.be/DL3IPyEXRKU
+- Gerenciador de pacotes — https://youtu.be/5lsE1TTXhFw
+- O que é API — https://youtu.be/Q-lyQ7BdDXE
+- O que é HTTP — https://youtu.be/3r5kXcLH2Dg
+- Verbos HTTP — https://youtu.be/XNWcDodB8ys
+- Documentação de API — https://youtu.be/3nl9AzttzBQ
+- Node.js — https://youtu.be/k-cHApRy6EY
+- JS e Node (playlist) — https://www.youtube.com/watch?v=lQAJ-T1QTYc&list=PL9tY_tDo_Q0C0hs1aGgtJbEH1EBlyzZdG
+- TypeScript — aulas 1 e 2 + playlist
+- NestJS — https://youtu.be/ju983eSUw-8
+- Segurança — https://youtu.be/aGVN6aHKkE0
+- Prisma ORM — https://youtu.be/x39vqeBTUmE
+- MySQL — https://youtu.be/Ofktsne-utM
+- HTML5 e CSS3 (Guanabara) — https://www.youtube.com/playlist?list=PLHz_AreHm4dkZ9-atkcmcBaMZdmLHft8n
+
+## Como adicionar ou editar conteúdo
+
+Todo o catálogo está em `assets/js/data.js`. O fluxo resumido:
+
+1. Leia `.opencode/skills/cursosweb/SKILL.md`.
+2. Localize a trilha/módulo/aula.
+3. Adicione o objeto seguindo o schema (trilha → módulos → aulas).
+4. Para vídeos, informe `tipo: "video"`, `youtubeId` e `url`.
+5. Para playlists, informe `tipo: "playlist"`, `playlistId` e `url`.
+6. Para conteúdo próprio, informe `tipo: "conceito"` e `conteudo: []`.
+7. Rode a validação e teste no navegador.
+
+Validação rápida:
+
+```powershell
+node -e "global.window=global; require('./assets/js/data.js'); console.log(window.CURSOS_WEB.validar())"
+```
+
+O resultado esperado é `[]`. A validação também roda automaticamente no console do navegador.
+
+> **Atenção:** nunca renomeie IDs existentes sem criar uma migração. Eles compõem a chave do progresso do aluno (`trilhaId/moduloId/aulaId`).
+
+## Progresso
+
+- Chave: `cursosweb:progresso:v1`
+- Estado: `{ versao, concluidas, ultimaAula, atualizadoEm }`
+- Cada aula concluída gera uma chave `trilhaId/moduloId/aulaId`.
+- O progresso é recalculado a partir do catálogo atual; chaves órfãs são ignoradas.
+- Abrir o site por `file://` e por `http://localhost` cria progressos separados.
+
+## Observações de conteúdo
+
+- A playlist de HTML/CSS do Guanabara é a base recomendada antes de React.
+- O curso de MySQL foi mantido como fundamento de SQL e modelagem. O stack principal do time usa PostgreSQL/psql; a própria aula exibe uma nota explicativa.
+- A aula de testes é conceitual e cobre o que é cada tipo (unitário, integração, E2E) e quando cada um importa, sem exigir profundidade prematura.
+- Títulos de vídeos são descritivos e podem ser ajustados sem afetar o progresso.
+
+## Skill para outras IAs
+
+A skill completa está em:
+
+```text
+.opencode/skills/cursosweb/SKILL.md
+```
+
+Ela inclui:
+
+- mapa de arquivos e fluxo de dados;
+- schema campo a campo de trilhas, módulos, aulas e blocos conceituais;
+- regras de IDs, progresso e migração;
+- receitas para adicionar/alterar/remover conteúdo;
+- convenções visuais, acessibilidade e segurança;
+- passo a passo de leitura do estado atual;
+- checklist de validação e definição de pronto.
+
+## Limitações
+
+- Não há autenticação, banco de dados ou sincronização entre dispositivos.
+- Não há CMS: a edição é feita no arquivo de dados.
+- O progresso é local ao navegador e à origem.
+- O catálogo inicial é uma base; a skill foi feita para expansão segura.
