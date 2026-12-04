@@ -94,10 +94,34 @@
     const maisTags =
       tagsRestantes > 0 ? `<span class="tag tag-mais">+${tagsRestantes}</span>` : "";
 
+    const imagem = typeof trilha.imagem === "string" ? trilha.imagem.trim() : "";
+    const nivel = UI.escapar(trilha.nivel || "Livre");
+
+    const midiaHtml = imagem
+      ? `<span class="card-midia">
+        <img
+          class="card-imagem"
+          src="${UI.escapar(imagem)}"
+          alt=""
+          width="640"
+          height="260"
+          loading="lazy"
+          decoding="async"
+        >
+        <span class="card-nivel">${nivel}</span>
+      </span>`
+      : `<div class="card-topo">
+        <span class="card-icone">${UI.icone(trilha.icone || "book")}</span>
+        <span class="card-nivel">${nivel}</span>
+      </div>`;
+
     const link = `trilha.html?id=${encodeURIComponent(trilha.id)}`;
 
     const card = document.createElement("a");
-    card.className = "card-trilha" + (concluida ? " card-concluida" : "");
+    card.className =
+      "card-trilha" +
+      (concluida ? " card-concluida" : "") +
+      (imagem ? " card-com-imagem" : "");
     card.href = link;
     card.style.setProperty("--cor", cor);
     card.dataset.categoria = trilha.categoriaId;
@@ -109,35 +133,34 @@
     );
 
     card.innerHTML = `
-      <div class="card-topo">
-        <span class="card-icone">${UI.icone(trilha.icone || "book")}</span>
-        <span class="card-nivel">${UI.escapar(trilha.nivel || "Livre")}</span>
-      </div>
+      ${midiaHtml}
 
-      <div class="card-eyebrow">
-        <span class="card-categoria">${UI.escapar(categoria ? categoria.nome : "Trilha")}</span>
-        ${trilha.destaque ? '<span class="selo selo-destaque">Comece aqui</span>' : ""}
-      </div>
-      <h3>${UI.escapar(trilha.titulo)}</h3>
-      <p class="card-descricao">${UI.escapar(trilha.descricao)}</p>
-
-      <div class="tags card-tags">${tagsHtml}${maisTags}</div>
-
-      ${
-        iniciada
-          ? `<div class="card-progresso">
-        <div class="card-progresso-topo">
-          <span>${concluida ? "Trilha concluída" : "Seu progresso"}</span>
-          <strong>${progresso.percentual}%</strong>
+      <div class="card-conteudo">
+        <div class="card-eyebrow">
+          <span class="card-categoria">${UI.escapar(categoria ? categoria.nome : "Trilha")}</span>
+          ${trilha.destaque ? '<span class="selo selo-destaque">Comece aqui</span>' : ""}
         </div>
-        <div class="barra" aria-hidden="true"><span style="width: ${progresso.percentual}%"></span></div>
-      </div>`
-          : ""
-      }
+        <h3>${UI.escapar(trilha.titulo)}</h3>
+        <p class="card-descricao">${UI.escapar(trilha.descricao)}</p>
 
-      <div class="card-rodape">
-        <span class="card-meta">${trilha.modulos.length} módulos · ${totalAulas} aulas</span>
-        <span class="card-cta">${rotuloCta} ${UI.icone("arrow-right", "icone-pequeno")}</span>
+        <div class="tags card-tags">${tagsHtml}${maisTags}</div>
+
+        ${
+          iniciada
+            ? `<div class="card-progresso">
+          <div class="card-progresso-topo">
+            <span>${concluida ? "Trilha concluída" : "Seu progresso"}</span>
+            <strong>${progresso.percentual}%</strong>
+          </div>
+          <div class="barra" aria-hidden="true"><span style="width: ${progresso.percentual}%"></span></div>
+        </div>`
+            : ""
+        }
+
+        <div class="card-rodape">
+          <span class="card-meta">${trilha.modulos.length} módulos · ${totalAulas} aulas</span>
+          <span class="card-cta">${rotuloCta} ${UI.icone("arrow-right", "icone-pequeno")}</span>
+        </div>
       </div>
     `;
 

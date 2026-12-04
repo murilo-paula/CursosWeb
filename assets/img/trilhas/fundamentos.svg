@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
+  <rect width="640" height="260" fill="#f2f3ff"/>
+  <circle cx="556" cy="34" r="118" fill="#e3e6ff"/>
+  <circle cx="72" cy="236" r="64" fill="#e9ebff"/>
+
+  <rect x="104" y="52" width="300" height="160" rx="16" fill="#ffffff" stroke="#c9cdf6" stroke-width="3"/>
+  <path d="M104 88h300" stroke="#c9cdf6" stroke-width="3"/>
+  <circle cx="126" cy="70" r="5" fill="#4f46e5" opacity="0.35"/>
+  <circle cx="144" cy="70" r="5" fill="#4f46e5" opacity="0.2"/>
+  <circle cx="162" cy="70" r="5" fill="#4f46e5" opacity="0.12"/>
+  <text x="254" y="166" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="54" font-weight="700" fill="#4f46e5">&lt;/&gt;</text>
+  <rect x="132" y="188" width="54" height="6" rx="3" fill="#4f46e5" opacity="0.25"/>
+  <rect x="196" y="188" width="80" height="6" rx="3" fill="#4f46e5" opacity="0.15"/>
+
+  <path d="M470 92v48h58" fill="none" stroke="#4f46e5" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="470" cy="88" r="10" fill="#ffffff" stroke="#4f46e5" stroke-width="4"/>
+  <circle cx="470" cy="148" r="10" fill="#ffffff" stroke="#4f46e5" stroke-width="4"/>
+  <circle cx="536" cy="140" r="10" fill="#4f46e5"/>
+  <rect x="500" y="204" width="42" height="6" rx="3" fill="#4f46e5" opacity="0.2"/>
+</svg>
