@@ -66,6 +66,7 @@
     listaModulos: document.getElementById("lista-modulos"),
     player: document.getElementById("player-midia"),
     aulaMeta: document.getElementById("aula-meta"),
+    aulaPosicao: document.getElementById("aula-posicao"),
     aulaTitulo: document.getElementById("aula-titulo"),
     aulaDescricao: document.getElementById("aula-descricao"),
     conceito: document.getElementById("conceito-conteudo"),
@@ -182,11 +183,11 @@
     el.contador.textContent = `${progresso.concluidas}/${progresso.total}`;
 
     if (progresso.total === 0) {
-      el.progressoTexto.textContent = "Nenhuma aula cadastrada.";
+      el.progressoTexto.textContent = "Nenhuma aula cadastrada";
     } else if (progresso.percentual === 100) {
-      el.progressoTexto.textContent = "Trilha concluída. Todas as aulas foram feitas!";
+      el.progressoTexto.textContent = "Trilha concluída";
     } else {
-      el.progressoTexto.textContent = `${progresso.concluidas} de ${progresso.total} aulas concluídas`;
+      el.progressoTexto.textContent = `${progresso.concluidas} de ${progresso.total} aulas`;
     }
 
     document.querySelectorAll("[data-modulo-bloco]").forEach((bloco) => {
@@ -228,8 +229,8 @@
 
     const concluida = Progresso.estaConcluida(trilha.id, atual.modulo.id, atual.aula.id);
 
-    el.btnConcluir.classList.toggle("botao-primario", !concluida);
-    el.btnConcluir.classList.toggle("botao-sucesso", concluida);
+    el.btnConcluir.classList.toggle("botao-secundario", !concluida);
+    el.btnConcluir.classList.toggle("botao-concluida", concluida);
     el.btnConcluir.setAttribute("aria-pressed", String(concluida));
     el.btnConcluir.title = concluida
       ? "Clique para desmarcar esta aula"
@@ -345,14 +346,20 @@
 
     const { modulo, aula } = atual;
     const tipo = UI.rotuloTipo(aula.tipo);
-    const detalheCanal = aula.canal ? UI.escapar(aula.canal) : "Cursos Web";
+    const indiceAula = aulasPlanas.findIndex(
+      (item) => item.modulo.id === modulo.id && item.aula.id === aula.id
+    );
+    const indiceModulo = trilha.modulos.findIndex((item) => item.id === modulo.id);
+    const posicao = `Aula ${indiceAula + 1} de ${aulasPlanas.length}`;
+    const rotuloModulo = `Módulo ${indiceModulo + 1} de ${trilha.modulos.length} · ${modulo.titulo}`;
 
+    el.aulaPosicao.textContent = aula.canal ? `${posicao} · ${aula.canal}` : posicao;
     el.aulaMeta.innerHTML = `
       <span class="badge-tipo badge-${UI.escapar(aula.tipo)}">
         ${UI.icone(UI.iconeTipo(aula.tipo))}
         ${tipo}
       </span>
-      <span class="aula-canal">${detalheCanal} · ${UI.escapar(modulo.titulo)}</span>
+      <span class="aula-canal">${UI.escapar(rotuloModulo)}</span>
     `;
 
     el.aulaTitulo.textContent = aula.titulo;
@@ -452,14 +459,19 @@
         const url = new URL(window.location.href);
         url.searchParams.set("id", trilha.id);
         url.searchParams.set("aula", localizada.aula.id);
+        url.hash = "";
         window.history.replaceState(null, "", url.toString());
       } catch (erro) {
         console.warn("[Cursos Web] Não foi possível atualizar a URL da aula.", erro);
       }
     }
 
-    if (config.rolar && window.matchMedia("(max-width: 1040px)").matches) {
-      el.layout.scrollIntoView({ behavior: "smooth", block: "start" });
+    if (config.rolar && window.matchMedia("(max-width: 960px)").matches) {
+      const reduzirMovimento = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      el.layout.scrollIntoView({
+        behavior: reduzirMovimento ? "auto" : "smooth",
+        block: "start",
+      });
     }
   }
 
