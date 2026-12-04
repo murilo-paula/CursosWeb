@@ -24,7 +24,6 @@
 
       <nav class="topo-nav" aria-label="Navegação principal">
         <a href="index.html">Início</a>
-        <a href="index.html#trilhas">Todas as trilhas</a>
         <a class="botao botao-pequeno botao-secundario" href="index.html#trilhas">
           <span data-icone="arrow-left" aria-hidden="true"></span>
           Catálogo
@@ -44,31 +43,29 @@
           <span id="migalha-atual"></span>
         </nav>
 
-        <div class="curso-hero-grade">
-          <div class="curso-identidade">
-            <span class="curso-icone" id="curso-icone" aria-hidden="true"></span>
-            <div class="curso-identidade-texto">
-              <div class="curso-selos">
-                <span class="selo" id="curso-categoria"></span>
-                <span class="selo selo-suave" id="curso-nivel"></span>
-                <span class="selo selo-destaque" id="curso-destaque" hidden>Comece aqui</span>
-              </div>
-              <h1 id="curso-titulo"></h1>
-              <p class="curso-descricao" id="curso-descricao"></p>
-              <div class="curso-meta" id="curso-meta"></div>
-              <div class="tags" id="curso-tags"></div>
+        <div class="curso-identidade">
+          <span class="curso-icone" id="curso-icone" aria-hidden="true"></span>
+          <div class="curso-identidade-texto">
+            <div class="curso-selos">
+              <span class="selo" id="curso-categoria"></span>
+              <span class="selo selo-suave" id="curso-nivel"></span>
+              <span class="selo selo-destaque" id="curso-destaque" hidden>Comece aqui</span>
             </div>
-          </div>
+            <h1 id="curso-titulo"></h1>
+            <p class="curso-descricao" id="curso-descricao"></p>
 
-          <aside class="curso-progresso" aria-label="Progresso desta trilha">
-            <div class="curso-progresso-topo">
-              <span>Seu progresso</span>
-              <strong id="curso-pct">0%</strong>
+            <div class="curso-resumo">
+              <div class="curso-meta" id="curso-meta"></div>
+
+              <div class="curso-progresso" aria-label="Progresso desta trilha">
+                <span id="curso-progresso-texto">0 de 0 aulas</span>
+                <div class="barra" aria-hidden="true"><span id="curso-barra" style="width: 0%"></span></div>
+                <strong id="curso-pct">0%</strong>
+              </div>
             </div>
-            <div class="barra" aria-hidden="true"><span id="curso-barra" style="width: 0%"></span></div>
-            <p id="curso-progresso-texto">0 de 0 aulas</p>
-            <p class="micro">Salvo automaticamente neste navegador.</p>
-          </aside>
+
+            <div class="tags" id="curso-tags"></div>
+          </div>
         </div>
       </div>
     </section>
@@ -90,11 +87,21 @@
     <div class="container curso-layout" id="curso-layout" hidden>
       <section class="aula-coluna">
         <article class="aula-card">
+          <header class="aula-cabecalho">
+            <div class="aula-cabecalho-topo">
+              <div class="aula-meta" id="aula-meta"></div>
+              <a class="atalho-modulos" href="#modulos" aria-label="Ir para a lista de módulos">
+                <span data-icone="layers" aria-hidden="true"></span>
+                Módulos
+              </a>
+            </div>
+            <p class="aula-posicao" id="aula-posicao"></p>
+            <h2 id="aula-titulo"></h2>
+          </header>
+
           <div class="midia" id="player-midia"></div>
 
           <div class="aula-corpo">
-            <div class="aula-meta" id="aula-meta"></div>
-            <h2 id="aula-titulo"></h2>
             <p class="aula-descricao" id="aula-descricao"></p>
 
             <div class="conceito-conteudo" id="conceito-conteudo" hidden></div>
@@ -105,12 +112,12 @@
             </div>
 
             <div class="aula-acoes">
-              <button class="botao botao-primario" id="btn-concluir" type="button"></button>
+              <button class="botao botao-secundario" id="btn-concluir" type="button"></button>
               <a class="botao botao-secundario" id="link-youtube" href="#" target="_blank" rel="noopener noreferrer" hidden>
                 Abrir no YouTube
                 <span data-icone="external" aria-hidden="true"></span>
               </a>
-              <button class="botao botao-fantasma" id="btn-proxima" type="button">
+              <button class="botao botao-primario" id="btn-proxima" type="button">
                 Próxima aula
                 <span data-icone="arrow-right" aria-hidden="true"></span>
               </button>
@@ -119,7 +126,7 @@
         </article>
       </section>
 
-      <aside class="conteudo-coluna">
+      <aside class="conteudo-coluna" id="modulos" tabindex="-1">
         <div class="conteudo-card">
           <div class="conteudo-topo">
             <div>

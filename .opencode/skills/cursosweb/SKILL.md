@@ -113,7 +113,7 @@ Texto aceita só `**negrito**` e `` `código` ``; **sem HTML** e sem itálico. `
 - [ ] `CURSOS_WEB.validar()` → `[]`; console limpo.
 - [ ] Home: contagem, cards, busca, filtros de categoria/tecnologia e estado vazio.
 - [ ] Progresso: marcar/desmarcar, recarregar, barras e "Continue de onde parou".
-- [ ] Trilha: player/playlist/conceito, "Abrir no YouTube", próxima aula e deep link.
+- [ ] Trilha: player/playlist/conceito, "Aula X de Y", "Abrir no YouTube", próxima aula, atalho de módulos no mobile e deep link.
 - [ ] Mobile ~390px e desktop ~1000–1280px sem overflow.
 - [ ] Sem placeholder ou link quebrado; README/skill atualizados se a arquitetura mudou.
 

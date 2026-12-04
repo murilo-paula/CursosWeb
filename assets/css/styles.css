@@ -281,14 +281,17 @@ ol {
   color: var(--texto);
 }
 
-.botao-sucesso {
-  background: var(--sucesso);
-  color: #fff;
-  box-shadow: 0 8px 20px -10px rgba(11, 122, 85, 0.8);
+.botao-concluida {
+  background: #ecfdf5;
+  border-color: #a7f3d0;
+  color: var(--sucesso);
+  box-shadow: none;
 }
 
-.botao-sucesso:hover {
-  background: #096a4a;
+.botao-concluida:hover {
+  background: #d1fae5;
+  border-color: #6ee7b7;
+  color: #096a4a;
 }
 
 .botao-pequeno {
@@ -1380,7 +1383,7 @@ ol {
 }
 
 .curso-hero {
-  padding: var(--esp-7) 0;
+  padding: var(--esp-5) 0 var(--esp-6);
   border-bottom: 1px solid var(--borda);
   background: var(--superficie);
 }
@@ -1390,7 +1393,7 @@ ol {
   flex-wrap: wrap;
   align-items: center;
   gap: 8px;
-  margin-bottom: 24px;
+  margin-bottom: 14px;
   color: var(--texto-fraco);
   font-size: var(--texto-xs);
   font-weight: 500;
@@ -1410,24 +1413,17 @@ ol {
   font-weight: 600;
 }
 
-.curso-hero-grade {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) 290px;
-  align-items: start;
-  gap: 42px;
-}
-
 .curso-identidade {
   display: flex;
   align-items: flex-start;
-  gap: 20px;
+  gap: 18px;
 }
 
 .curso-icone {
   display: grid;
   place-items: center;
-  width: 64px;
-  height: 64px;
+  width: 56px;
+  height: 56px;
   flex: 0 0 auto;
   border: 1px solid color-mix(in srgb, var(--cor-trilha) 18%, #fff);
   border-radius: var(--raio-md);
@@ -1437,8 +1433,8 @@ ol {
 }
 
 .curso-icone .icone {
-  width: 30px;
-  height: 30px;
+  width: 27px;
+  height: 27px;
 }
 
 .curso-identidade-texto {
@@ -1449,7 +1445,7 @@ ol {
   display: flex;
   flex-wrap: wrap;
   gap: 7px;
-  margin-bottom: 8px;
+  margin-bottom: 6px;
 }
 
 .curso-selos .selo:first-child {
@@ -1458,24 +1454,33 @@ ol {
 }
 
 .curso-identidade h1 {
-  margin: 0 0 10px;
-  font-size: clamp(2rem, 3.6vw, 2.9rem);
+  margin: 0 0 8px;
+  font-size: clamp(1.55rem, 3.4vw, 2.3rem);
   letter-spacing: -0.045em;
-  line-height: 1.1;
+  line-height: 1.15;
 }
 
 .curso-descricao {
-  max-width: 720px;
+  max-width: 760px;
   color: var(--texto-suave);
-  font-size: var(--texto-md);
-  line-height: 1.7;
+  font-size: var(--texto-sm);
+  line-height: 1.62;
+}
+
+.curso-resumo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 24px;
+  margin-top: 14px;
 }
 
 .curso-meta {
   display: flex;
   flex-wrap: wrap;
-  gap: 18px;
-  margin: 18px 0 14px;
+  gap: 16px;
+  margin: 0;
   color: var(--texto-suave);
   font-size: var(--texto-xs);
   font-weight: 600;
@@ -1494,39 +1499,39 @@ ol {
 }
 
 .curso-progresso {
-  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 220px;
+  max-width: 300px;
+  padding: 7px 12px;
   border: 1px solid var(--borda);
-  border-radius: var(--raio-md);
-  background: var(--superficie);
-  box-shadow: var(--sombra-sm);
+  border-radius: var(--raio-pill);
+  background: #f8f9fd;
 }
 
-.curso-progresso-topo {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 12px;
-  margin-bottom: 10px;
+.curso-progresso > span {
   color: var(--texto-suave);
   font-size: var(--texto-2xs);
   font-weight: 600;
-}
-
-.curso-progresso-topo strong {
-  color: color-mix(in srgb, var(--cor-trilha) 70%, var(--texto));
-  font-family: var(--fonte-titulo);
-  font-size: 1.5rem;
-  letter-spacing: -0.04em;
+  white-space: nowrap;
 }
 
 .curso-progresso .barra {
-  height: 7px;
+  flex: 1;
+  min-width: 56px;
+  height: 6px;
 }
 
-.curso-progresso > p:not(.micro) {
-  margin: 10px 0 4px;
-  color: var(--texto-suave);
-  font-size: var(--texto-xs);
+.curso-progresso strong {
+  color: color-mix(in srgb, var(--cor-trilha) 70%, var(--texto));
+  font-family: var(--fonte-titulo);
+  font-size: var(--texto-sm);
+  letter-spacing: -0.02em;
+}
+
+.curso-identidade-texto > .tags {
+  margin-top: 12px;
 }
 
 .curso-layout {
@@ -1544,6 +1549,67 @@ ol {
   border-radius: var(--raio-lg);
   background: var(--superficie);
   box-shadow: var(--sombra-md);
+}
+
+.aula-cabecalho {
+  padding: 22px 30px 20px;
+  border-bottom: 1px solid #edf0f6;
+}
+
+.aula-cabecalho-topo {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.aula-cabecalho .aula-meta {
+  margin-bottom: 8px;
+}
+
+.aula-posicao {
+  margin-bottom: 5px;
+  color: var(--texto-fraco);
+  font-size: var(--texto-2xs);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.aula-cabecalho h2 {
+  font-size: clamp(1.2rem, 2.2vw, 1.5rem);
+  letter-spacing: -0.03em;
+  line-height: 1.3;
+}
+
+.atalho-modulos {
+  display: none;
+  align-items: center;
+  gap: 6px;
+  flex: 0 0 auto;
+  padding: 7px 11px;
+  border: 1px solid var(--borda);
+  border-radius: var(--raio-pill);
+  background: #f8f9fd;
+  color: var(--texto-suave);
+  font-size: var(--texto-2xs);
+  font-weight: 700;
+  text-decoration: none;
+  transition:
+    border-color 0.18s ease,
+    color 0.18s ease,
+    background-color 0.18s ease;
+}
+
+.atalho-modulos:hover {
+  border-color: color-mix(in srgb, var(--cor-trilha) 35%, var(--borda));
+  background: color-mix(in srgb, var(--cor-trilha) 8%, #fff);
+  color: color-mix(in srgb, var(--cor-trilha) 75%, var(--texto));
+}
+
+.atalho-modulos .icone {
+  width: 14px;
+  height: 14px;
 }
 
 .midia {
@@ -1677,12 +1743,6 @@ ol {
   color: var(--texto-fraco);
   font-size: var(--texto-xs);
   font-weight: 500;
-}
-
-.aula-corpo h2 {
-  margin-bottom: 9px;
-  font-size: clamp(1.45rem, 2.4vw, 1.85rem);
-  letter-spacing: -0.03em;
 }
 
 .aula-descricao {
@@ -1880,7 +1940,7 @@ ol {
   border-top: 1px solid #edf0f6;
 }
 
-.aula-acoes .botao-fantasma {
+.aula-acoes .botao-primario {
   margin-left: auto;
 }
 
@@ -2214,10 +2274,6 @@ ol {
   .curso-layout {
     grid-template-columns: minmax(0, 1fr) 350px;
   }
-
-  .curso-hero-grade {
-    gap: 28px;
-  }
 }
 
 @media (max-width: 960px) {
@@ -2274,17 +2330,17 @@ ol {
     margin-top: 8px;
   }
 
-  .curso-hero-grade {
-    grid-template-columns: 1fr;
-  }
-
-  .curso-progresso {
-    max-width: 380px;
-  }
-
   .curso-layout {
     grid-template-columns: minmax(0, 1fr);
     gap: 22px;
+  }
+
+  .atalho-modulos {
+    display: inline-flex;
+  }
+
+  .conteudo-coluna {
+    scroll-margin-top: 84px;
   }
 
   .aula-coluna {
@@ -2371,7 +2427,7 @@ ol {
     padding: 24px 20px;
   }
 
-  .aula-acoes .botao-fantasma {
+  .aula-acoes .botao-primario {
     margin-left: 0;
   }
 }
@@ -2468,26 +2524,36 @@ ol {
   }
 
   .curso-hero {
-    padding-top: 24px;
+    padding-top: 16px;
   }
 
   .curso-identidade {
-    flex-direction: column;
-    gap: 14px;
+    flex-direction: row;
+    gap: 12px;
   }
 
   .curso-progresso {
+    width: 100%;
     max-width: none;
   }
 
   .curso-layout {
-    padding-top: 24px;
+    padding-top: 20px;
     padding-bottom: 54px;
   }
 
   .curso-icone {
-    width: 48px;
-    height: 48px;
+    width: 44px;
+    height: 44px;
+  }
+
+  .curso-icone .icone {
+    width: 22px;
+    height: 22px;
+  }
+
+  .aula-cabecalho {
+    padding: 18px 20px 16px;
   }
 
   .aula-card {
