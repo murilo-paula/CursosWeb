@@ -45,6 +45,15 @@
   document.documentElement.style.setProperty("--cor-trilha", cor);
   document.title = `${trilha.titulo} — Cursos Web`;
 
+  const metaDescricao = document.querySelector('meta[name="description"]');
+  if (metaDescricao) {
+    const descricao = `Trilha ${trilha.titulo}: ${trilha.descricao}`
+      .replace(/\s+/g, " ")
+      .trim();
+    metaDescricao.content =
+      descricao.length > 158 ? `${descricao.slice(0, 155).trimEnd()}…` : descricao;
+  }
+
   let atual = null;
 
   const el = {
@@ -438,11 +447,35 @@
     return aulasPlanas[indice + 1];
   }
 
+  function urlDaAula(aulaId) {
+    const url = new URL(window.location.href);
+    url.searchParams.set("id", trilha.id);
+    url.searchParams.set("aula", aulaId);
+    url.hash = "";
+    return url.toString();
+  }
+
+  function atualizarUrlAula(aulaId, modo) {
+    try {
+      const url = urlDaAula(aulaId);
+      const estado = { aula: aulaId };
+
+      if (modo === "push") {
+        window.history.pushState(estado, "", url);
+      } else {
+        window.history.replaceState(estado, "", url);
+      }
+    } catch (erro) {
+      console.warn("[Cursos Web] Não foi possível atualizar a URL da aula.", erro);
+    }
+  }
+
   function selecionarAula(aulaId, opcoes) {
     const config = opcoes || {};
     const localizada = dados.localizarAula(trilha, aulaId);
     if (!localizada) return;
 
+    const anterior = atual;
     atual = localizada;
     Progresso.registrarAcesso(trilha.id, atual.modulo.id, atual.aula.id);
 
@@ -455,15 +488,14 @@
     }
 
     if (config.atualizarUrl !== false) {
-      try {
-        const url = new URL(window.location.href);
-        url.searchParams.set("id", trilha.id);
-        url.searchParams.set("aula", localizada.aula.id);
-        url.hash = "";
-        window.history.replaceState(null, "", url.toString());
-      } catch (erro) {
-        console.warn("[Cursos Web] Não foi possível atualizar a URL da aula.", erro);
-      }
+      const repetida =
+        anterior &&
+        anterior.modulo.id === localizada.modulo.id &&
+        anterior.aula.id === localizada.aula.id;
+      atualizarUrlAula(
+        localizada.aula.id,
+        config.historico === "replace" || repetida ? "replace" : "push"
+      );
     }
 
     if (config.rolar && window.matchMedia("(max-width: 960px)").matches) {
@@ -519,6 +551,16 @@
     if (proxima) selecionarAula(proxima.aula.id, { rolar: true });
   });
 
+  window.addEventListener("popstate", () => {
+    const aulaId = new URLSearchParams(window.location.search).get("aula");
+    if (!aulaId) return;
+
+    const localizada = dados.localizarAula(trilha, aulaId);
+    if (!localizada) return;
+
+    selecionarAula(aulaId, { rolar: false, atualizarUrl: false });
+  });
+
   /* ---------------------------------------------------------------------- */
   /* Inicialização                                                          */
   /* ---------------------------------------------------------------------- */
@@ -555,5 +597,5 @@
       : { modulo: aulasPlanas[0].modulo, aula: aulasPlanas[0].aula };
   }
 
-  selecionarAula(alvo.aula.id, { rolar: false });
+  selecionarAula(alvo.aula.id, { rolar: false, historico: "replace" });
 })();
