@@ -95,7 +95,7 @@ window.CURSOS_WEB = {
               youtubeId: "Ejkb_YpuHWs",
               canal: "Curso em Vídeo",
               descricao:
-                "Aula 1 de 41 da playlist “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
+                "Vídeo 1 de 41 da série “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
               tags: ["HTML", "CSS", "Front-end"],
               nota:
                 "Sugestão: faça os exercícios em paralelo e adapte o ritmo à sua base. Esta sequência cobre o Módulo 1 do curso do Curso em Vídeo.",
@@ -108,7 +108,7 @@ window.CURSOS_WEB = {
               youtubeId: "jgQjeqGRdgA",
               canal: "Curso em Vídeo",
               descricao:
-                "Aula 2 de 41 da playlist “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
+                "Vídeo 2 de 41 da série “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
               tags: ["HTML", "CSS", "Front-end"],
             },
             {
@@ -119,7 +119,7 @@ window.CURSOS_WEB = {
               youtubeId: "VfIXgGJWLvA",
               canal: "Curso em Vídeo",
               descricao:
-                "Aula 3 de 41 da playlist “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
+                "Vídeo 3 de 41 da série “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
               tags: ["HTML", "CSS", "Front-end"],
             },
             {
@@ -130,7 +130,7 @@ window.CURSOS_WEB = {
               youtubeId: "57wyfS560Uk",
               canal: "Curso em Vídeo",
               descricao:
-                "Aula 4 de 41 da playlist “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
+                "Vídeo 4 de 41 da série “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
               tags: ["HTML", "CSS", "Front-end"],
             },
             {
@@ -141,7 +141,7 @@ window.CURSOS_WEB = {
               youtubeId: "0zLjVhHdOm8",
               canal: "Curso em Vídeo",
               descricao:
-                "Aula 5 de 41 da playlist “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
+                "Vídeo 5 de 41 da série “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
               tags: ["HTML", "CSS", "Front-end"],
             },
             {
@@ -152,7 +152,7 @@ window.CURSOS_WEB = {
               youtubeId: "F74GKCLXUWM",
               canal: "Curso em Vídeo",
               descricao:
-                "Aula 6 de 41 da playlist “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
+                "Vídeo 6 de 41 da série “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
               tags: ["HTML", "CSS", "Front-end"],
             },
             {
@@ -163,7 +163,7 @@ window.CURSOS_WEB = {
               youtubeId: "nlO5hySqJFA",
               canal: "Curso em Vídeo",
               descricao:
-                "Aula 7 de 41 da playlist “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
+                "Vídeo 7 de 41 da série “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
               tags: ["HTML", "CSS", "Front-end"],
             },
             {
@@ -174,7 +174,7 @@ window.CURSOS_WEB = {
               youtubeId: "RFHSt1PCy0k",
               canal: "Curso em Vídeo",
               descricao:
-                "Aula 8 de 41 da playlist “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
+                "Vídeo 8 de 41 da série “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
               tags: ["HTML", "CSS", "Front-end"],
             },
             {
@@ -185,7 +185,7 @@ window.CURSOS_WEB = {
               youtubeId: "B4FU3NFRTDw",
               canal: "Curso em Vídeo",
               descricao:
-                "Aula 9 de 41 da playlist “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
+                "Vídeo 9 de 41 da série “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
               tags: ["HTML", "CSS", "Front-end"],
             },
             {
@@ -196,7 +196,7 @@ window.CURSOS_WEB = {
               youtubeId: "iSqf2iPqJNM",
               canal: "Curso em Vídeo",
               descricao:
-                "Aula 10 de 41 da playlist “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
+                "Vídeo 10 de 41 da série “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
               tags: ["HTML", "CSS", "Front-end"],
             },
             {
@@ -207,7 +207,7 @@ window.CURSOS_WEB = {
               youtubeId: "UForX7ehChM",
               canal: "Curso em Vídeo",
               descricao:
-                "Aula 11 de 41 da playlist “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
+                "Vídeo 11 de 41 da série “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
               tags: ["HTML", "CSS", "Front-end"],
             },
             {
@@ -218,7 +218,7 @@ window.CURSOS_WEB = {
               youtubeId: "E6CdIawPTh0",
               canal: "Curso em Vídeo",
               descricao:
-                "Aula 12 de 41 da playlist “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
+                "Vídeo 12 de 41 da série “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
               tags: ["HTML", "CSS", "Front-end"],
             },
             {
@@ -229,7 +229,7 @@ window.CURSOS_WEB = {
               youtubeId: "f6NTJdtEFOc",
               canal: "Curso em Vídeo",
               descricao:
-                "Aula 13 de 41 da playlist “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
+                "Vídeo 13 de 41 da série “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
               tags: ["HTML", "CSS", "Front-end"],
             },
             {
@@ -240,7 +240,7 @@ window.CURSOS_WEB = {
               youtubeId: "nhMdFe3WwYc",
               canal: "Curso em Vídeo",
               descricao:
-                "Aula 14 de 41 da playlist “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
+                "Vídeo 14 de 41 da série “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
               tags: ["HTML", "CSS", "Front-end"],
             },
             {
@@ -251,7 +251,7 @@ window.CURSOS_WEB = {
               youtubeId: "bDULqeGEvAw",
               canal: "Curso em Vídeo",
               descricao:
-                "Aula 15 de 41 da playlist “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
+                "Vídeo 15 de 41 da série “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
               tags: ["HTML", "CSS", "Front-end"],
             },
             {
@@ -262,7 +262,7 @@ window.CURSOS_WEB = {
               youtubeId: "xg-vHgLF0mI",
               canal: "Curso em Vídeo",
               descricao:
-                "Aula 16 de 41 da playlist “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
+                "Vídeo 16 de 41 da série “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
               tags: ["HTML", "CSS", "Front-end"],
             },
             {
@@ -273,7 +273,7 @@ window.CURSOS_WEB = {
               youtubeId: "8rkuukKA8a4",
               canal: "Curso em Vídeo",
               descricao:
-                "Aula 17 de 41 da playlist “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
+                "Vídeo 17 de 41 da série “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
               tags: ["HTML", "CSS", "Front-end"],
             },
             {
@@ -284,7 +284,7 @@ window.CURSOS_WEB = {
               youtubeId: "CwOmEetWMnU",
               canal: "Curso em Vídeo",
               descricao:
-                "Aula 18 de 41 da playlist “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
+                "Vídeo 18 de 41 da série “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
               tags: ["HTML", "CSS", "Front-end"],
             },
             {
@@ -295,7 +295,7 @@ window.CURSOS_WEB = {
               youtubeId: "1ZeettFfxys",
               canal: "Curso em Vídeo",
               descricao:
-                "Aula 19 de 41 da playlist “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
+                "Vídeo 19 de 41 da série “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
               tags: ["HTML", "CSS", "Front-end"],
             },
             {
@@ -306,7 +306,7 @@ window.CURSOS_WEB = {
               youtubeId: "aiOEBhozEOg",
               canal: "Curso em Vídeo",
               descricao:
-                "Aula 20 de 41 da playlist “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
+                "Vídeo 20 de 41 da série “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
               tags: ["HTML", "CSS", "Front-end"],
             },
             {
@@ -317,7 +317,7 @@ window.CURSOS_WEB = {
               youtubeId: "HaSgt1hK2Fs",
               canal: "Curso em Vídeo",
               descricao:
-                "Aula 21 de 41 da playlist “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
+                "Vídeo 21 de 41 da série “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
               tags: ["HTML", "CSS", "Front-end"],
             },
             {
@@ -328,7 +328,7 @@ window.CURSOS_WEB = {
               youtubeId: "T-d_hsO3hUI",
               canal: "Curso em Vídeo",
               descricao:
-                "Aula 22 de 41 da playlist “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
+                "Vídeo 22 de 41 da série “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
               tags: ["HTML", "CSS", "Front-end"],
             },
             {
@@ -339,7 +339,7 @@ window.CURSOS_WEB = {
               youtubeId: "8TgKFYkcO5Y",
               canal: "Curso em Vídeo",
               descricao:
-                "Aula 23 de 41 da playlist “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
+                "Vídeo 23 de 41 da série “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
               tags: ["HTML", "CSS", "Front-end"],
             },
             {
@@ -350,7 +350,7 @@ window.CURSOS_WEB = {
               youtubeId: "4ynvsrkamt8",
               canal: "Curso em Vídeo",
               descricao:
-                "Aula 24 de 41 da playlist “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
+                "Vídeo 24 de 41 da série “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
               tags: ["HTML", "CSS", "Front-end"],
             },
             {
@@ -361,7 +361,7 @@ window.CURSOS_WEB = {
               youtubeId: "JlE0pzESf5g",
               canal: "Curso em Vídeo",
               descricao:
-                "Aula 25 de 41 da playlist “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
+                "Vídeo 25 de 41 da série “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
               tags: ["HTML", "CSS", "Front-end"],
             },
             {
@@ -372,7 +372,7 @@ window.CURSOS_WEB = {
               youtubeId: "Ez1kgIyoGuE",
               canal: "Curso em Vídeo",
               descricao:
-                "Aula 26 de 41 da playlist “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
+                "Vídeo 26 de 41 da série “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
               tags: ["HTML", "CSS", "Front-end"],
             },
             {
@@ -383,7 +383,7 @@ window.CURSOS_WEB = {
               youtubeId: "LeOVXQDsAIY",
               canal: "Curso em Vídeo",
               descricao:
-                "Aula 27 de 41 da playlist “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
+                "Vídeo 27 de 41 da série “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
               tags: ["HTML", "CSS", "Front-end"],
             },
             {
@@ -394,7 +394,7 @@ window.CURSOS_WEB = {
               youtubeId: "LeLnlT-ZKw8",
               canal: "Curso em Vídeo",
               descricao:
-                "Aula 28 de 41 da playlist “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
+                "Vídeo 28 de 41 da série “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
               tags: ["HTML", "CSS", "Front-end"],
             },
             {
@@ -405,7 +405,7 @@ window.CURSOS_WEB = {
               youtubeId: "Jszz7M676y8",
               canal: "Curso em Vídeo",
               descricao:
-                "Aula 29 de 41 da playlist “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
+                "Vídeo 29 de 41 da série “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
               tags: ["HTML", "CSS", "Front-end"],
             },
             {
@@ -416,7 +416,7 @@ window.CURSOS_WEB = {
               youtubeId: "suL56Mdx22Y",
               canal: "Curso em Vídeo",
               descricao:
-                "Aula 30 de 41 da playlist “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
+                "Vídeo 30 de 41 da série “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
               tags: ["HTML", "CSS", "Front-end"],
             },
             {
@@ -427,7 +427,7 @@ window.CURSOS_WEB = {
               youtubeId: "E01LDVj0Rpg",
               canal: "Curso em Vídeo",
               descricao:
-                "Aula 31 de 41 da playlist “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
+                "Vídeo 31 de 41 da série “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
               tags: ["HTML", "CSS", "Front-end"],
             },
             {
@@ -438,7 +438,7 @@ window.CURSOS_WEB = {
               youtubeId: "cAgkwPWE4hU",
               canal: "Curso em Vídeo",
               descricao:
-                "Aula 32 de 41 da playlist “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
+                "Vídeo 32 de 41 da série “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
               tags: ["HTML", "CSS", "Front-end"],
             },
             {
@@ -449,7 +449,7 @@ window.CURSOS_WEB = {
               youtubeId: "4OZYsFl-J9s",
               canal: "Curso em Vídeo",
               descricao:
-                "Aula 33 de 41 da playlist “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
+                "Vídeo 33 de 41 da série “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
               tags: ["HTML", "CSS", "Front-end"],
             },
             {
@@ -460,7 +460,7 @@ window.CURSOS_WEB = {
               youtubeId: "DjOSM72cYac",
               canal: "Curso em Vídeo",
               descricao:
-                "Aula 34 de 41 da playlist “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
+                "Vídeo 34 de 41 da série “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
               tags: ["HTML", "CSS", "Front-end"],
             },
             {
@@ -471,7 +471,7 @@ window.CURSOS_WEB = {
               youtubeId: "TCeyIwFGkYo",
               canal: "Curso em Vídeo",
               descricao:
-                "Aula 35 de 41 da playlist “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
+                "Vídeo 35 de 41 da série “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
               tags: ["HTML", "CSS", "Front-end"],
             },
             {
@@ -482,7 +482,7 @@ window.CURSOS_WEB = {
               youtubeId: "3hng-hmSv2Y",
               canal: "Curso em Vídeo",
               descricao:
-                "Aula 36 de 41 da playlist “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
+                "Vídeo 36 de 41 da série “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
               tags: ["HTML", "CSS", "Front-end"],
             },
             {
@@ -493,7 +493,7 @@ window.CURSOS_WEB = {
               youtubeId: "gqrySQQzvvQ",
               canal: "Curso em Vídeo",
               descricao:
-                "Aula 37 de 41 da playlist “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
+                "Vídeo 37 de 41 da série “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
               tags: ["HTML", "CSS", "Front-end"],
             },
             {
@@ -504,7 +504,7 @@ window.CURSOS_WEB = {
               youtubeId: "byqhpuVpvEI",
               canal: "Curso em Vídeo",
               descricao:
-                "Aula 38 de 41 da playlist “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
+                "Vídeo 38 de 41 da série “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
               tags: ["HTML", "CSS", "Front-end"],
             },
             {
@@ -515,7 +515,7 @@ window.CURSOS_WEB = {
               youtubeId: "fzyab4P2pn8",
               canal: "Curso em Vídeo",
               descricao:
-                "Aula 39 de 41 da playlist “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
+                "Vídeo 39 de 41 da série “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
               tags: ["HTML", "CSS", "Front-end"],
             },
             {
@@ -526,7 +526,7 @@ window.CURSOS_WEB = {
               youtubeId: "-i1JVMspDJQ",
               canal: "Curso em Vídeo",
               descricao:
-                "Aula 40 de 41 da playlist “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
+                "Vídeo 40 de 41 da série “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
               tags: ["HTML", "CSS", "Front-end"],
             },
             {
@@ -537,7 +537,7 @@ window.CURSOS_WEB = {
               youtubeId: "xYLizixflv4",
               canal: "Curso em Vídeo",
               descricao:
-                "Aula 41 de 41 da playlist “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
+                "Vídeo 41 de 41 da série “Curso completo de HTML5 e CSS3”, do Curso em Vídeo.",
               tags: ["HTML", "CSS", "Front-end"],
             },
           ],
@@ -990,400 +990,400 @@ window.CURSOS_WEB = {
             },
             {
               id: "js-node-01",
-              titulo: "Introdução ao Curso de Javascript em NodeJs por Rincko Dev",
+              titulo: "Introdução ao Curso de Javascript em NodeJs",
               tipo: "video",
               url: "https://youtu.be/lQAJ-T1QTYc",
               youtubeId: "lQAJ-T1QTYc",
               canal: "Rincko Dev",
               descricao:
-                "Aula 1 de 43 da playlist “JavaScript e Node.js”, de Rincko Dev.",
+                "Vídeo 1 de 43 da série “JavaScript e Node.js”, de Rincko Dev.",
               tags: ["JavaScript", "Node.js"],
               nota:
                 "Série indicada para consolidar a base de JavaScript antes de avançar para APIs.",
             },
             {
               id: "js-node-02",
-              titulo: "Passos Inicias - 01",
+              titulo: "Passos Inicias",
               tipo: "video",
               url: "https://youtu.be/BybQKM6dNSk",
               youtubeId: "BybQKM6dNSk",
               canal: "Rincko Dev",
               descricao:
-                "Aula 2 de 43 da playlist “JavaScript e Node.js”, de Rincko Dev.",
+                "Vídeo 2 de 43 da série “JavaScript e Node.js”, de Rincko Dev.",
               tags: ["JavaScript", "Node.js"],
             },
             {
               id: "js-node-03",
-              titulo: "Variáveis const let var - 02",
+              titulo: "Variáveis const let var",
               tipo: "video",
               url: "https://youtu.be/CjqID5jnt6c",
               youtubeId: "CjqID5jnt6c",
               canal: "Rincko Dev",
               descricao:
-                "Aula 3 de 43 da playlist “JavaScript e Node.js”, de Rincko Dev.",
+                "Vídeo 3 de 43 da série “JavaScript e Node.js”, de Rincko Dev.",
               tags: ["JavaScript", "Node.js"],
             },
             {
               id: "js-node-04",
-              titulo: "Comentários - 03",
+              titulo: "Comentários",
               tipo: "video",
               url: "https://youtu.be/-7eLC-S0rsg",
               youtubeId: "-7eLC-S0rsg",
               canal: "Rincko Dev",
               descricao:
-                "Aula 4 de 43 da playlist “JavaScript e Node.js”, de Rincko Dev.",
+                "Vídeo 4 de 43 da série “JavaScript e Node.js”, de Rincko Dev.",
               tags: ["JavaScript", "Node.js"],
             },
             {
               id: "js-node-05",
-              titulo: "Operadores aritméticos - 04",
+              titulo: "Operadores aritméticos",
               tipo: "video",
               url: "https://youtu.be/JYuanjMc7-E",
               youtubeId: "JYuanjMc7-E",
               canal: "Rincko Dev",
               descricao:
-                "Aula 5 de 43 da playlist “JavaScript e Node.js”, de Rincko Dev.",
+                "Vídeo 5 de 43 da série “JavaScript e Node.js”, de Rincko Dev.",
               tags: ["JavaScript", "Node.js"],
             },
             {
               id: "js-node-06",
-              titulo: "Operadores de atribuição - 05",
+              titulo: "Operadores de atribuição",
               tipo: "video",
               url: "https://youtu.be/Nyam6lfIozQ",
               youtubeId: "Nyam6lfIozQ",
               canal: "Rincko Dev",
               descricao:
-                "Aula 6 de 43 da playlist “JavaScript e Node.js”, de Rincko Dev.",
+                "Vídeo 6 de 43 da série “JavaScript e Node.js”, de Rincko Dev.",
               tags: ["JavaScript", "Node.js"],
             },
             {
               id: "js-node-07",
-              titulo: "Operadores de comparação - 06",
+              titulo: "Operadores de comparação",
               tipo: "video",
               url: "https://youtu.be/QGlWpVAwd0w",
               youtubeId: "QGlWpVAwd0w",
               canal: "Rincko Dev",
               descricao:
-                "Aula 7 de 43 da playlist “JavaScript e Node.js”, de Rincko Dev.",
+                "Vídeo 7 de 43 da série “JavaScript e Node.js”, de Rincko Dev.",
               tags: ["JavaScript", "Node.js"],
             },
             {
               id: "js-node-08",
-              titulo: "Operadores lógicos - 07",
+              titulo: "Operadores lógicos",
               tipo: "video",
               url: "https://youtu.be/lvxlgdbiadg",
               youtubeId: "lvxlgdbiadg",
               canal: "Rincko Dev",
               descricao:
-                "Aula 8 de 43 da playlist “JavaScript e Node.js”, de Rincko Dev.",
+                "Vídeo 8 de 43 da série “JavaScript e Node.js”, de Rincko Dev.",
               tags: ["JavaScript", "Node.js"],
             },
             {
               id: "js-node-09",
-              titulo: "Operador ternário - 08",
+              titulo: "Operador ternário",
               tipo: "video",
               url: "https://youtu.be/b0wdsEeL9Qs",
               youtubeId: "b0wdsEeL9Qs",
               canal: "Rincko Dev",
               descricao:
-                "Aula 9 de 43 da playlist “JavaScript e Node.js”, de Rincko Dev.",
+                "Vídeo 9 de 43 da série “JavaScript e Node.js”, de Rincko Dev.",
               tags: ["JavaScript", "Node.js"],
             },
             {
               id: "js-node-10",
-              titulo: "Estrutura condicional IF ELSE - 09",
+              titulo: "Estrutura condicional IF ELSE",
               tipo: "video",
               url: "https://youtu.be/2bJJk-h9vnk",
               youtubeId: "2bJJk-h9vnk",
               canal: "Rincko Dev",
               descricao:
-                "Aula 10 de 43 da playlist “JavaScript e Node.js”, de Rincko Dev.",
+                "Vídeo 10 de 43 da série “JavaScript e Node.js”, de Rincko Dev.",
               tags: ["JavaScript", "Node.js"],
             },
             {
               id: "js-node-11",
-              titulo: "Estrutura condicional Switch - 10",
+              titulo: "Estrutura condicional Switch",
               tipo: "video",
               url: "https://youtu.be/KnVQK7MA5-M",
               youtubeId: "KnVQK7MA5-M",
               canal: "Rincko Dev",
               descricao:
-                "Aula 11 de 43 da playlist “JavaScript e Node.js”, de Rincko Dev.",
+                "Vídeo 11 de 43 da série “JavaScript e Node.js”, de Rincko Dev.",
               tags: ["JavaScript", "Node.js"],
             },
             {
               id: "js-node-12",
-              titulo: "Laço de repetição For - 11",
+              titulo: "Laço de repetição For",
               tipo: "video",
               url: "https://youtu.be/mqUENFTPaJ4",
               youtubeId: "mqUENFTPaJ4",
               canal: "Rincko Dev",
               descricao:
-                "Aula 12 de 43 da playlist “JavaScript e Node.js”, de Rincko Dev.",
+                "Vídeo 12 de 43 da série “JavaScript e Node.js”, de Rincko Dev.",
               tags: ["JavaScript", "Node.js"],
             },
             {
               id: "js-node-13",
-              titulo: "Laço de repetição While - 12",
+              titulo: "Laço de repetição While",
               tipo: "video",
               url: "https://youtu.be/cEsja73uCv0",
               youtubeId: "cEsja73uCv0",
               canal: "Rincko Dev",
               descricao:
-                "Aula 13 de 43 da playlist “JavaScript e Node.js”, de Rincko Dev.",
+                "Vídeo 13 de 43 da série “JavaScript e Node.js”, de Rincko Dev.",
               tags: ["JavaScript", "Node.js"],
             },
             {
               id: "js-node-14",
-              titulo: "Funções - 13",
+              titulo: "Funções",
               tipo: "video",
               url: "https://youtu.be/vEaXCspfdn4",
               youtubeId: "vEaXCspfdn4",
               canal: "Rincko Dev",
               descricao:
-                "Aula 14 de 43 da playlist “JavaScript e Node.js”, de Rincko Dev.",
+                "Vídeo 14 de 43 da série “JavaScript e Node.js”, de Rincko Dev.",
               tags: ["JavaScript", "Node.js"],
             },
             {
               id: "js-node-15",
-              titulo: "Arrays - 14",
+              titulo: "Arrays",
               tipo: "video",
               url: "https://youtu.be/lI_zXy8QXKw",
               youtubeId: "lI_zXy8QXKw",
               canal: "Rincko Dev",
               descricao:
-                "Aula 15 de 43 da playlist “JavaScript e Node.js”, de Rincko Dev.",
+                "Vídeo 15 de 43 da série “JavaScript e Node.js”, de Rincko Dev.",
               tags: ["JavaScript", "Node.js"],
             },
             {
               id: "js-node-16",
-              titulo: "Objetos - 15",
+              titulo: "Objetos",
               tipo: "video",
               url: "https://youtu.be/l-Mp5leVKIE",
               youtubeId: "l-Mp5leVKIE",
               canal: "Rincko Dev",
               descricao:
-                "Aula 16 de 43 da playlist “JavaScript e Node.js”, de Rincko Dev.",
+                "Vídeo 16 de 43 da série “JavaScript e Node.js”, de Rincko Dev.",
               tags: ["JavaScript", "Node.js"],
             },
             {
               id: "js-node-17",
-              titulo: "Escopos (Bloco, Função e Léxico) - 16",
+              titulo: "Escopos (Bloco, Função e Léxico)",
               tipo: "video",
               url: "https://youtu.be/QojABD2cq-w",
               youtubeId: "QojABD2cq-w",
               canal: "Rincko Dev",
               descricao:
-                "Aula 17 de 43 da playlist “JavaScript e Node.js”, de Rincko Dev.",
+                "Vídeo 17 de 43 da série “JavaScript e Node.js”, de Rincko Dev.",
               tags: ["JavaScript", "Node.js"],
             },
             {
               id: "js-node-18",
-              titulo: "Desestruturação - 17",
+              titulo: "Desestruturação",
               tipo: "video",
               url: "https://youtu.be/1HVN0zYU8IE",
               youtubeId: "1HVN0zYU8IE",
               canal: "Rincko Dev",
               descricao:
-                "Aula 18 de 43 da playlist “JavaScript e Node.js”, de Rincko Dev.",
+                "Vídeo 18 de 43 da série “JavaScript e Node.js”, de Rincko Dev.",
               tags: ["JavaScript", "Node.js"],
             },
             {
               id: "js-node-19",
-              titulo: "Módulos (CommonJs vs ES Modules) - 18",
+              titulo: "Módulos (CommonJs vs ES Modules)",
               tipo: "video",
               url: "https://youtu.be/mfKnoUgzlVs",
               youtubeId: "mfKnoUgzlVs",
               canal: "Rincko Dev",
               descricao:
-                "Aula 19 de 43 da playlist “JavaScript e Node.js”, de Rincko Dev.",
+                "Vídeo 19 de 43 da série “JavaScript e Node.js”, de Rincko Dev.",
               tags: ["JavaScript", "Node.js"],
             },
             {
               id: "js-node-20",
-              titulo: "Bibliotecas (Dependências) - 19",
+              titulo: "Bibliotecas (Dependências)",
               tipo: "video",
               url: "https://youtu.be/-Oer9-x3Kkk",
               youtubeId: "-Oer9-x3Kkk",
               canal: "Rincko Dev",
               descricao:
-                "Aula 20 de 43 da playlist “JavaScript e Node.js”, de Rincko Dev.",
+                "Vídeo 20 de 43 da série “JavaScript e Node.js”, de Rincko Dev.",
               tags: ["JavaScript", "Node.js"],
             },
             {
               id: "js-node-21",
-              titulo: "Scripts - 20",
+              titulo: "Scripts",
               tipo: "video",
               url: "https://youtu.be/4F7Smv-A1aY",
               youtubeId: "4F7Smv-A1aY",
               canal: "Rincko Dev",
               descricao:
-                "Aula 21 de 43 da playlist “JavaScript e Node.js”, de Rincko Dev.",
+                "Vídeo 21 de 43 da série “JavaScript e Node.js”, de Rincko Dev.",
               tags: ["JavaScript", "Node.js"],
             },
             {
               id: "js-node-22",
-              titulo: "Caminhos - 21",
+              titulo: "Caminhos",
               tipo: "video",
               url: "https://youtu.be/IwNpt6p9YH8",
               youtubeId: "IwNpt6p9YH8",
               canal: "Rincko Dev",
               descricao:
-                "Aula 22 de 43 da playlist “JavaScript e Node.js”, de Rincko Dev.",
+                "Vídeo 22 de 43 da série “JavaScript e Node.js”, de Rincko Dev.",
               tags: ["JavaScript", "Node.js"],
             },
             {
               id: "js-node-23",
-              titulo: "Strings do javascript - 22",
+              titulo: "Strings do javascript",
               tipo: "video",
               url: "https://youtu.be/Fb9qN5XdN64",
               youtubeId: "Fb9qN5XdN64",
               canal: "Rincko Dev",
               descricao:
-                "Aula 23 de 43 da playlist “JavaScript e Node.js”, de Rincko Dev.",
+                "Vídeo 23 de 43 da série “JavaScript e Node.js”, de Rincko Dev.",
               tags: ["JavaScript", "Node.js"],
             },
             {
               id: "js-node-24",
-              titulo: "Booleans do javascript - 23",
+              titulo: "Booleans do javascript",
               tipo: "video",
               url: "https://youtu.be/NBEZD49tEh0",
               youtubeId: "NBEZD49tEh0",
               canal: "Rincko Dev",
               descricao:
-                "Aula 24 de 43 da playlist “JavaScript e Node.js”, de Rincko Dev.",
+                "Vídeo 24 de 43 da série “JavaScript e Node.js”, de Rincko Dev.",
               tags: ["JavaScript", "Node.js"],
             },
             {
               id: "js-node-25",
-              titulo: "Funções callbacks - 24",
+              titulo: "Funções callbacks",
               tipo: "video",
               url: "https://youtu.be/Kri5hBvvJxk",
               youtubeId: "Kri5hBvvJxk",
               canal: "Rincko Dev",
               descricao:
-                "Aula 25 de 43 da playlist “JavaScript e Node.js”, de Rincko Dev.",
+                "Vídeo 25 de 43 da série “JavaScript e Node.js”, de Rincko Dev.",
               tags: ["JavaScript", "Node.js"],
             },
             {
               id: "js-node-26",
-              titulo: "O que são callbacks? - 24.2",
+              titulo: "O que são callbacks?",
               tipo: "video",
               url: "https://youtu.be/RhZmIdu46SY",
               youtubeId: "RhZmIdu46SY",
               canal: "Rincko Dev",
               descricao:
-                "Aula 26 de 43 da playlist “JavaScript e Node.js”, de Rincko Dev.",
+                "Vídeo 26 de 43 da série “JavaScript e Node.js”, de Rincko Dev.",
               tags: ["JavaScript", "Node.js"],
             },
             {
               id: "js-node-27",
-              titulo: "Funções recursivas - 25",
+              titulo: "Funções recursivas",
               tipo: "video",
               url: "https://youtu.be/1BDpbxpHNng",
               youtubeId: "1BDpbxpHNng",
               canal: "Rincko Dev",
               descricao:
-                "Aula 27 de 43 da playlist “JavaScript e Node.js”, de Rincko Dev.",
+                "Vídeo 27 de 43 da série “JavaScript e Node.js”, de Rincko Dev.",
               tags: ["JavaScript", "Node.js"],
             },
             {
               id: "js-node-28",
-              titulo: "Promises async/await - 26",
+              titulo: "Promises async/await",
               tipo: "video",
               url: "https://youtu.be/fHZpT-gyZbI",
               youtubeId: "fHZpT-gyZbI",
               canal: "Rincko Dev",
               descricao:
-                "Aula 28 de 43 da playlist “JavaScript e Node.js”, de Rincko Dev.",
+                "Vídeo 28 de 43 da série “JavaScript e Node.js”, de Rincko Dev.",
               tags: ["JavaScript", "Node.js"],
             },
             {
               id: "js-node-29",
-              titulo: "Tratamento de erros (try/catch) - 27",
+              titulo: "Tratamento de erros (try/catch)",
               tipo: "video",
               url: "https://youtu.be/u0s_0tdqUaI",
               youtubeId: "u0s_0tdqUaI",
               canal: "Rincko Dev",
               descricao:
-                "Aula 29 de 43 da playlist “JavaScript e Node.js”, de Rincko Dev.",
+                "Vídeo 29 de 43 da série “JavaScript e Node.js”, de Rincko Dev.",
               tags: ["JavaScript", "Node.js"],
             },
             {
               id: "js-node-30",
-              titulo: "Classes (constructor, get, set) - 28",
+              titulo: "Classes (constructor, get, set)",
               tipo: "video",
               url: "https://youtu.be/y2ZynuzG0VI",
               youtubeId: "y2ZynuzG0VI",
               canal: "Rincko Dev",
               descricao:
-                "Aula 30 de 43 da playlist “JavaScript e Node.js”, de Rincko Dev.",
+                "Vídeo 30 de 43 da série “JavaScript e Node.js”, de Rincko Dev.",
               tags: ["JavaScript", "Node.js"],
             },
             {
               id: "js-node-31",
-              titulo: "Datas - 29",
+              titulo: "Datas",
               tipo: "video",
               url: "https://youtu.be/JoeSipSn78g",
               youtubeId: "JoeSipSn78g",
               canal: "Rincko Dev",
               descricao:
-                "Aula 31 de 43 da playlist “JavaScript e Node.js”, de Rincko Dev.",
+                "Vídeo 31 de 43 da série “JavaScript e Node.js”, de Rincko Dev.",
               tags: ["JavaScript", "Node.js"],
             },
             {
               id: "js-node-32",
-              titulo: "Sets - 30",
+              titulo: "Sets",
               tipo: "video",
               url: "https://youtu.be/X4YxCFZ_HOI",
               youtubeId: "X4YxCFZ_HOI",
               canal: "Rincko Dev",
               descricao:
-                "Aula 32 de 43 da playlist “JavaScript e Node.js”, de Rincko Dev.",
+                "Vídeo 32 de 43 da série “JavaScript e Node.js”, de Rincko Dev.",
               tags: ["JavaScript", "Node.js"],
             },
             {
               id: "js-node-33",
-              titulo: "Maps - 31",
+              titulo: "Maps",
               tipo: "video",
               url: "https://youtu.be/k9g6z5o5F-M",
               youtubeId: "k9g6z5o5F-M",
               canal: "Rincko Dev",
               descricao:
-                "Aula 33 de 43 da playlist “JavaScript e Node.js”, de Rincko Dev.",
+                "Vídeo 33 de 43 da série “JavaScript e Node.js”, de Rincko Dev.",
               tags: ["JavaScript", "Node.js"],
             },
             {
               id: "js-node-34",
-              titulo: "Operadores Spread e Rest - 32",
+              titulo: "Operadores Spread e Rest",
               tipo: "video",
               url: "https://youtu.be/BRSFr-EWyDA",
               youtubeId: "BRSFr-EWyDA",
               canal: "Rincko Dev",
               descricao:
-                "Aula 34 de 43 da playlist “JavaScript e Node.js”, de Rincko Dev.",
+                "Vídeo 34 de 43 da série “JavaScript e Node.js”, de Rincko Dev.",
               tags: ["JavaScript", "Node.js"],
             },
             {
               id: "js-node-35",
-              titulo: "This do javascript - 33",
+              titulo: "This do javascript",
               tipo: "video",
               url: "https://youtu.be/Rsp0IJS9xP4",
               youtubeId: "Rsp0IJS9xP4",
               canal: "Rincko Dev",
               descricao:
-                "Aula 35 de 43 da playlist “JavaScript e Node.js”, de Rincko Dev.",
+                "Vídeo 35 de 43 da série “JavaScript e Node.js”, de Rincko Dev.",
               tags: ["JavaScript", "Node.js"],
             },
             {
               id: "js-node-36",
-              titulo: "Formato JSON - 34",
+              titulo: "Formato JSON",
               tipo: "video",
               url: "https://youtu.be/i7vukLGC0Gk",
               youtubeId: "i7vukLGC0Gk",
               canal: "Rincko Dev",
               descricao:
-                "Aula 36 de 43 da playlist “JavaScript e Node.js”, de Rincko Dev.",
+                "Vídeo 36 de 43 da série “JavaScript e Node.js”, de Rincko Dev.",
               tags: ["JavaScript", "Node.js"],
             },
             {
@@ -1394,7 +1394,7 @@ window.CURSOS_WEB = {
               youtubeId: "AZvgKXN2CQM",
               canal: "Rincko Dev",
               descricao:
-                "Aula 37 de 43 da playlist “JavaScript e Node.js”, de Rincko Dev.",
+                "Vídeo 37 de 43 da série “JavaScript e Node.js”, de Rincko Dev.",
               tags: ["JavaScript", "Node.js"],
             },
             {
@@ -1405,7 +1405,7 @@ window.CURSOS_WEB = {
               youtubeId: "hyMbq76tLKI",
               canal: "Rincko Dev",
               descricao:
-                "Aula 38 de 43 da playlist “JavaScript e Node.js”, de Rincko Dev.",
+                "Vídeo 38 de 43 da série “JavaScript e Node.js”, de Rincko Dev.",
               tags: ["JavaScript", "Node.js"],
             },
             {
@@ -1416,7 +1416,7 @@ window.CURSOS_WEB = {
               youtubeId: "Hp534Nez-cE",
               canal: "Rincko Dev",
               descricao:
-                "Aula 39 de 43 da playlist “JavaScript e Node.js”, de Rincko Dev.",
+                "Vídeo 39 de 43 da série “JavaScript e Node.js”, de Rincko Dev.",
               tags: ["JavaScript", "Node.js"],
             },
             {
@@ -1427,7 +1427,7 @@ window.CURSOS_WEB = {
               youtubeId: "s-HRkEftZvw",
               canal: "Rincko Dev",
               descricao:
-                "Aula 40 de 43 da playlist “JavaScript e Node.js”, de Rincko Dev.",
+                "Vídeo 40 de 43 da série “JavaScript e Node.js”, de Rincko Dev.",
               tags: ["JavaScript", "Node.js"],
             },
             {
@@ -1438,7 +1438,7 @@ window.CURSOS_WEB = {
               youtubeId: "gczyA2CYNQ4",
               canal: "Rincko Dev",
               descricao:
-                "Aula 41 de 43 da playlist “JavaScript e Node.js”, de Rincko Dev.",
+                "Vídeo 41 de 43 da série “JavaScript e Node.js”, de Rincko Dev.",
               tags: ["JavaScript", "Node.js"],
             },
             {
@@ -1449,7 +1449,7 @@ window.CURSOS_WEB = {
               youtubeId: "IoudeE-4bgg",
               canal: "Rincko Dev",
               descricao:
-                "Aula 42 de 43 da playlist “JavaScript e Node.js”, de Rincko Dev.",
+                "Vídeo 42 de 43 da série “JavaScript e Node.js”, de Rincko Dev.",
               tags: ["JavaScript", "Node.js"],
             },
             {
@@ -1460,7 +1460,7 @@ window.CURSOS_WEB = {
               youtubeId: "3A_jPSFl3lg",
               canal: "Rincko Dev",
               descricao:
-                "Aula 43 de 43 da playlist “JavaScript e Node.js”, de Rincko Dev.",
+                "Vídeo 43 de 43 da série “JavaScript e Node.js”, de Rincko Dev.",
               tags: ["JavaScript", "Node.js"],
             },
           ],
@@ -1500,471 +1500,471 @@ window.CURSOS_WEB = {
               youtubeId: "4pIo-p6pX34",
               canal: "Rincko Dev",
               descricao:
-                "Aula 1 de 43 da playlist “TypeScript”, de Rincko Dev.",
+                "Vídeo 1 de 43 da série “TypeScript”, de Rincko Dev.",
               tags: ["TypeScript"],
               nota:
                 "Série para revisar e aprofundar TypeScript no seu ritmo, com aulas sequenciais.",
             },
             {
               id: "typescript-02",
-              titulo: "01 - Setup do projeto typescript",
+              titulo: "Setup do projeto typescript",
               tipo: "video",
               url: "https://youtu.be/pFnxAakXUXI",
               youtubeId: "pFnxAakXUXI",
               canal: "Rincko Dev",
               descricao:
-                "Aula 2 de 43 da playlist “TypeScript”, de Rincko Dev.",
+                "Vídeo 2 de 43 da série “TypeScript”, de Rincko Dev.",
               tags: ["TypeScript"],
             },
             {
               id: "typescript-03",
-              titulo: "01.2 - Setup ATUALIZADO do projeto typescript (2026)",
+              titulo: "Setup ATUALIZADO do projeto typescript (2026)",
               tipo: "video",
               url: "https://youtu.be/nAva_j5wXVM",
               youtubeId: "nAva_j5wXVM",
               canal: "Rincko Dev",
               descricao:
-                "Aula 3 de 43 da playlist “TypeScript”, de Rincko Dev.",
+                "Vídeo 3 de 43 da série “TypeScript”, de Rincko Dev.",
               tags: ["TypeScript"],
             },
             {
               id: "typescript-04",
-              titulo: "02 - O que é o typescript?",
+              titulo: "O que é o typescript?",
               tipo: "video",
               url: "https://youtu.be/xHz3-mQMmUo",
               youtubeId: "xHz3-mQMmUo",
               canal: "Rincko Dev",
               descricao:
-                "Aula 4 de 43 da playlist “TypeScript”, de Rincko Dev.",
+                "Vídeo 4 de 43 da série “TypeScript”, de Rincko Dev.",
               tags: ["TypeScript"],
             },
             {
               id: "typescript-05",
-              titulo: "03 - Typescript é javascript!",
+              titulo: "Typescript é javascript!",
               tipo: "video",
               url: "https://youtu.be/9BBEv5ibNak",
               youtubeId: "9BBEv5ibNak",
               canal: "Rincko Dev",
               descricao:
-                "Aula 5 de 43 da playlist “TypeScript”, de Rincko Dev.",
+                "Vídeo 5 de 43 da série “TypeScript”, de Rincko Dev.",
               tags: ["TypeScript"],
             },
             {
               id: "typescript-06",
-              titulo: "04 - Type anotations",
+              titulo: "Type anotations",
               tipo: "video",
               url: "https://youtu.be/fQxgKChQvt4",
               youtubeId: "fQxgKChQvt4",
               canal: "Rincko Dev",
               descricao:
-                "Aula 6 de 43 da playlist “TypeScript”, de Rincko Dev.",
+                "Vídeo 6 de 43 da série “TypeScript”, de Rincko Dev.",
               tags: ["TypeScript"],
             },
             {
               id: "typescript-07",
-              titulo: "05 - Interface",
+              titulo: "Interface",
               tipo: "video",
               url: "https://youtu.be/YwtudT9ji0A",
               youtubeId: "YwtudT9ji0A",
               canal: "Rincko Dev",
               descricao:
-                "Aula 7 de 43 da playlist “TypeScript”, de Rincko Dev.",
+                "Vídeo 7 de 43 da série “TypeScript”, de Rincko Dev.",
               tags: ["TypeScript"],
             },
             {
               id: "typescript-08",
-              titulo: "06 - Type alias",
+              titulo: "Type alias",
               tipo: "video",
               url: "https://youtu.be/KVUo0ROPuBc",
               youtubeId: "KVUo0ROPuBc",
               canal: "Rincko Dev",
               descricao:
-                "Aula 8 de 43 da playlist “TypeScript”, de Rincko Dev.",
+                "Vídeo 8 de 43 da série “TypeScript”, de Rincko Dev.",
               tags: ["TypeScript"],
             },
             {
               id: "typescript-09",
-              titulo: "07 - Tuplas",
+              titulo: "Tuplas",
               tipo: "video",
               url: "https://youtu.be/tSskvyIYHIs",
               youtubeId: "tSskvyIYHIs",
               canal: "Rincko Dev",
               descricao:
-                "Aula 9 de 43 da playlist “TypeScript”, de Rincko Dev.",
+                "Vídeo 9 de 43 da série “TypeScript”, de Rincko Dev.",
               tags: ["TypeScript"],
             },
             {
               id: "typescript-10",
-              titulo: "08 - Enum (Enumeration)",
+              titulo: "Enum (Enumeration)",
               tipo: "video",
               url: "https://youtu.be/EfO9JwGA620",
               youtubeId: "EfO9JwGA620",
               canal: "Rincko Dev",
               descricao:
-                "Aula 10 de 43 da playlist “TypeScript”, de Rincko Dev.",
+                "Vídeo 10 de 43 da série “TypeScript”, de Rincko Dev.",
               tags: ["TypeScript"],
             },
             {
               id: "typescript-11",
-              titulo: "09 - Intersections (type intersection)",
+              titulo: "Intersections (type intersection)",
               tipo: "video",
               url: "https://youtu.be/nSjDwCnmTMI",
               youtubeId: "nSjDwCnmTMI",
               canal: "Rincko Dev",
               descricao:
-                "Aula 11 de 43 da playlist “TypeScript”, de Rincko Dev.",
+                "Vídeo 11 de 43 da série “TypeScript”, de Rincko Dev.",
               tags: ["TypeScript"],
             },
             {
               id: "typescript-12",
-              titulo: "10 - Union types",
+              titulo: "Union types",
               tipo: "video",
               url: "https://youtu.be/PPK5wUVrKaU",
               youtubeId: "PPK5wUVrKaU",
               canal: "Rincko Dev",
               descricao:
-                "Aula 12 de 43 da playlist “TypeScript”, de Rincko Dev.",
+                "Vídeo 12 de 43 da série “TypeScript”, de Rincko Dev.",
               tags: ["TypeScript"],
             },
             {
               id: "typescript-13",
-              titulo: "11 - Tipagem de funções",
+              titulo: "Tipagem de funções",
               tipo: "video",
               url: "https://youtu.be/Xne-b7peCeo",
               youtubeId: "Xne-b7peCeo",
               canal: "Rincko Dev",
               descricao:
-                "Aula 13 de 43 da playlist “TypeScript”, de Rincko Dev.",
+                "Vídeo 13 de 43 da série “TypeScript”, de Rincko Dev.",
               tags: ["TypeScript"],
             },
             {
               id: "typescript-14",
-              titulo: "12 - Classes com typescript",
+              titulo: "Classes com typescript",
               tipo: "video",
               url: "https://youtu.be/U_RNBSIit-w",
               youtubeId: "U_RNBSIit-w",
               canal: "Rincko Dev",
               descricao:
-                "Aula 14 de 43 da playlist “TypeScript”, de Rincko Dev.",
+                "Vídeo 14 de 43 da série “TypeScript”, de Rincko Dev.",
               tags: ["TypeScript"],
             },
             {
               id: "typescript-15",
-              titulo: "13 - Overload",
+              titulo: "Overload",
               tipo: "video",
               url: "https://youtu.be/Th6XR3e6M1g",
               youtubeId: "Th6XR3e6M1g",
               canal: "Rincko Dev",
               descricao:
-                "Aula 15 de 43 da playlist “TypeScript”, de Rincko Dev.",
+                "Vídeo 15 de 43 da série “TypeScript”, de Rincko Dev.",
               tags: ["TypeScript"],
             },
             {
               id: "typescript-16",
-              titulo: "14 - Type guard",
+              titulo: "Type guard",
               tipo: "video",
               url: "https://youtu.be/pC9tJOLSaGM",
               youtubeId: "pC9tJOLSaGM",
               canal: "Rincko Dev",
               descricao:
-                "Aula 16 de 43 da playlist “TypeScript”, de Rincko Dev.",
+                "Vídeo 16 de 43 da série “TypeScript”, de Rincko Dev.",
               tags: ["TypeScript"],
             },
             {
               id: "typescript-17",
-              titulo: "15 - Narrowing (Refinamento de tipos)",
+              titulo: "Narrowing (Refinamento de tipos)",
               tipo: "video",
               url: "https://youtu.be/uFUuYmwwycE",
               youtubeId: "uFUuYmwwycE",
               canal: "Rincko Dev",
               descricao:
-                "Aula 17 de 43 da playlist “TypeScript”, de Rincko Dev.",
+                "Vídeo 17 de 43 da série “TypeScript”, de Rincko Dev.",
               tags: ["TypeScript"],
             },
             {
               id: "typescript-18",
-              titulo: "16 - Tipos genéricos",
+              titulo: "Tipos genéricos",
               tipo: "video",
               url: "https://youtu.be/XCDP-PvGFt8",
               youtubeId: "XCDP-PvGFt8",
               canal: "Rincko Dev",
               descricao:
-                "Aula 18 de 43 da playlist “TypeScript”, de Rincko Dev.",
+                "Vídeo 18 de 43 da série “TypeScript”, de Rincko Dev.",
               tags: ["TypeScript"],
             },
             {
               id: "typescript-19",
-              titulo: "17 - Records",
+              titulo: "Records",
               tipo: "video",
               url: "https://youtu.be/jMLw_VIWzQA",
               youtubeId: "jMLw_VIWzQA",
               canal: "Rincko Dev",
               descricao:
-                "Aula 19 de 43 da playlist “TypeScript”, de Rincko Dev.",
+                "Vídeo 19 de 43 da série “TypeScript”, de Rincko Dev.",
               tags: ["TypeScript"],
             },
             {
               id: "typescript-20",
-              titulo: "18 - \"Anotation\", \"as\" e \"satisfies\"",
+              titulo: "\"Anotation\", \"as\" e \"satisfies\"",
               tipo: "video",
               url: "https://youtu.be/OtukmmalKh4",
               youtubeId: "OtukmmalKh4",
               canal: "Rincko Dev",
               descricao:
-                "Aula 20 de 43 da playlist “TypeScript”, de Rincko Dev.",
+                "Vídeo 20 de 43 da série “TypeScript”, de Rincko Dev.",
               tags: ["TypeScript"],
             },
             {
               id: "typescript-21",
-              titulo: "19 - typeof",
+              titulo: "typeof",
               tipo: "video",
               url: "https://youtu.be/-148AKWEqdY",
               youtubeId: "-148AKWEqdY",
               canal: "Rincko Dev",
               descricao:
-                "Aula 21 de 43 da playlist “TypeScript”, de Rincko Dev.",
+                "Vídeo 21 de 43 da série “TypeScript”, de Rincko Dev.",
               tags: ["TypeScript"],
             },
             {
               id: "typescript-22",
-              titulo: "20 - keyof",
+              titulo: "keyof",
               tipo: "video",
               url: "https://youtu.be/sdB2VRWxgV4",
               youtubeId: "sdB2VRWxgV4",
               canal: "Rincko Dev",
               descricao:
-                "Aula 22 de 43 da playlist “TypeScript”, de Rincko Dev.",
+                "Vídeo 22 de 43 da série “TypeScript”, de Rincko Dev.",
               tags: ["TypeScript"],
             },
             {
               id: "typescript-23",
-              titulo: "21 - Tipagem condicional",
+              titulo: "Tipagem condicional",
               tipo: "video",
               url: "https://youtu.be/kZyjVxL0nsY",
               youtubeId: "kZyjVxL0nsY",
               canal: "Rincko Dev",
               descricao:
-                "Aula 23 de 43 da playlist “TypeScript”, de Rincko Dev.",
+                "Vídeo 23 de 43 da série “TypeScript”, de Rincko Dev.",
               tags: ["TypeScript"],
             },
             {
               id: "typescript-24",
-              titulo: "22 - never",
+              titulo: "never",
               tipo: "video",
               url: "https://youtu.be/j2O7A4zkZAA",
               youtubeId: "j2O7A4zkZAA",
               canal: "Rincko Dev",
               descricao:
-                "Aula 24 de 43 da playlist “TypeScript”, de Rincko Dev.",
+                "Vídeo 24 de 43 da série “TypeScript”, de Rincko Dev.",
               tags: ["TypeScript"],
             },
             {
               id: "typescript-25",
-              titulo: "23 - readonly",
+              titulo: "readonly",
               tipo: "video",
               url: "https://youtu.be/LN08k_IFgys",
               youtubeId: "LN08k_IFgys",
               canal: "Rincko Dev",
               descricao:
-                "Aula 25 de 43 da playlist “TypeScript”, de Rincko Dev.",
+                "Vídeo 25 de 43 da série “TypeScript”, de Rincko Dev.",
               tags: ["TypeScript"],
             },
             {
               id: "typescript-26",
-              titulo: "24 - as const",
+              titulo: "as const",
               tipo: "video",
               url: "https://youtu.be/bKMav8BaAx0",
               youtubeId: "bKMav8BaAx0",
               canal: "Rincko Dev",
               descricao:
-                "Aula 26 de 43 da playlist “TypeScript”, de Rincko Dev.",
+                "Vídeo 26 de 43 da série “TypeScript”, de Rincko Dev.",
               tags: ["TypeScript"],
             },
             {
               id: "typescript-27",
-              titulo: "25 - Pick",
+              titulo: "Pick",
               tipo: "video",
               url: "https://youtu.be/2UvBEd3Mztg",
               youtubeId: "2UvBEd3Mztg",
               canal: "Rincko Dev",
               descricao:
-                "Aula 27 de 43 da playlist “TypeScript”, de Rincko Dev.",
+                "Vídeo 27 de 43 da série “TypeScript”, de Rincko Dev.",
               tags: ["TypeScript"],
             },
             {
               id: "typescript-28",
-              titulo: "26 - Omit",
+              titulo: "Omit",
               tipo: "video",
               url: "https://youtu.be/fyiI1uAlufg",
               youtubeId: "fyiI1uAlufg",
               canal: "Rincko Dev",
               descricao:
-                "Aula 28 de 43 da playlist “TypeScript”, de Rincko Dev.",
+                "Vídeo 28 de 43 da série “TypeScript”, de Rincko Dev.",
               tags: ["TypeScript"],
             },
             {
               id: "typescript-29",
-              titulo: "27 - Partial",
+              titulo: "Partial",
               tipo: "video",
               url: "https://youtu.be/t6NdS0Uk8RY",
               youtubeId: "t6NdS0Uk8RY",
               canal: "Rincko Dev",
               descricao:
-                "Aula 29 de 43 da playlist “TypeScript”, de Rincko Dev.",
+                "Vídeo 29 de 43 da série “TypeScript”, de Rincko Dev.",
               tags: ["TypeScript"],
             },
             {
               id: "typescript-30",
-              titulo: "28 - Required",
+              titulo: "Required",
               tipo: "video",
               url: "https://youtu.be/Am6rTHg1FN0",
               youtubeId: "Am6rTHg1FN0",
               canal: "Rincko Dev",
               descricao:
-                "Aula 30 de 43 da playlist “TypeScript”, de Rincko Dev.",
+                "Vídeo 30 de 43 da série “TypeScript”, de Rincko Dev.",
               tags: ["TypeScript"],
             },
             {
               id: "typescript-31",
-              titulo: "29 - Exclude",
+              titulo: "Exclude",
               tipo: "video",
               url: "https://youtu.be/gPQWq9Iglr0",
               youtubeId: "gPQWq9Iglr0",
               canal: "Rincko Dev",
               descricao:
-                "Aula 31 de 43 da playlist “TypeScript”, de Rincko Dev.",
+                "Vídeo 31 de 43 da série “TypeScript”, de Rincko Dev.",
               tags: ["TypeScript"],
             },
             {
               id: "typescript-32",
-              titulo: "31 - NonNullable",
+              titulo: "NonNullable",
               tipo: "video",
               url: "https://youtu.be/em7Ir2bRwhA",
               youtubeId: "em7Ir2bRwhA",
               canal: "Rincko Dev",
               descricao:
-                "Aula 32 de 43 da playlist “TypeScript”, de Rincko Dev.",
+                "Vídeo 32 de 43 da série “TypeScript”, de Rincko Dev.",
               tags: ["TypeScript"],
             },
             {
               id: "typescript-33",
-              titulo: "30 - Extract",
+              titulo: "Extract",
               tipo: "video",
               url: "https://youtu.be/2Vb8C5-KnE0",
               youtubeId: "2Vb8C5-KnE0",
               canal: "Rincko Dev",
               descricao:
-                "Aula 33 de 43 da playlist “TypeScript”, de Rincko Dev.",
+                "Vídeo 33 de 43 da série “TypeScript”, de Rincko Dev.",
               tags: ["TypeScript"],
             },
             {
               id: "typescript-34",
-              titulo: "32 - Mapped Types",
+              titulo: "Mapped Types",
               tipo: "video",
               url: "https://youtu.be/kq-7J5w_LUA",
               youtubeId: "kq-7J5w_LUA",
               canal: "Rincko Dev",
               descricao:
-                "Aula 34 de 43 da playlist “TypeScript”, de Rincko Dev.",
+                "Vídeo 34 de 43 da série “TypeScript”, de Rincko Dev.",
               tags: ["TypeScript"],
             },
             {
               id: "typescript-35",
-              titulo: "33 - infer",
+              titulo: "infer",
               tipo: "video",
               url: "https://youtu.be/IdW0Z9npMb8",
               youtubeId: "IdW0Z9npMb8",
               canal: "Rincko Dev",
               descricao:
-                "Aula 35 de 43 da playlist “TypeScript”, de Rincko Dev.",
+                "Vídeo 35 de 43 da série “TypeScript”, de Rincko Dev.",
               tags: ["TypeScript"],
             },
             {
               id: "typescript-36",
-              titulo: "34 - Tipagem recursiva",
+              titulo: "Tipagem recursiva",
               tipo: "video",
               url: "https://youtu.be/RYSgZjau1rw",
               youtubeId: "RYSgZjau1rw",
               canal: "Rincko Dev",
               descricao:
-                "Aula 36 de 43 da playlist “TypeScript”, de Rincko Dev.",
+                "Vídeo 36 de 43 da série “TypeScript”, de Rincko Dev.",
               tags: ["TypeScript"],
             },
             {
               id: "typescript-37",
-              titulo: "35 - Módulos em typescript",
+              titulo: "Módulos em typescript",
               tipo: "video",
               url: "https://youtu.be/bPTONsV6q0U",
               youtubeId: "bPTONsV6q0U",
               canal: "Rincko Dev",
               descricao:
-                "Aula 37 de 43 da playlist “TypeScript”, de Rincko Dev.",
+                "Vídeo 37 de 43 da série “TypeScript”, de Rincko Dev.",
               tags: ["TypeScript"],
             },
             {
               id: "typescript-38",
-              titulo: "36 - declare e .d.ts",
+              titulo: "declare e .d.ts",
               tipo: "video",
               url: "https://youtu.be/9CAcvhI5JV4",
               youtubeId: "9CAcvhI5JV4",
               canal: "Rincko Dev",
               descricao:
-                "Aula 38 de 43 da playlist “TypeScript”, de Rincko Dev.",
+                "Vídeo 38 de 43 da série “TypeScript”, de Rincko Dev.",
               tags: ["TypeScript"],
             },
             {
               id: "typescript-39",
-              titulo: "37 - Import alias (atalhos/apelidos de importação)",
+              titulo: "Import alias (atalhos/apelidos de importação)",
               tipo: "video",
               url: "https://youtu.be/3txg1WdCp9w",
               youtubeId: "3txg1WdCp9w",
               canal: "Rincko Dev",
               descricao:
-                "Aula 39 de 43 da playlist “TypeScript”, de Rincko Dev.",
+                "Vídeo 39 de 43 da série “TypeScript”, de Rincko Dev.",
               tags: ["TypeScript"],
             },
             {
               id: "typescript-40",
-              titulo: "38 - Criando um projeto de API com fastify",
+              titulo: "Criando um projeto de API com fastify",
               tipo: "video",
               url: "https://youtu.be/KGMcmEgTcpo",
               youtubeId: "KGMcmEgTcpo",
               canal: "Rincko Dev",
               descricao:
-                "Aula 40 de 43 da playlist “TypeScript”, de Rincko Dev.",
+                "Vídeo 40 de 43 da série “TypeScript”, de Rincko Dev.",
               tags: ["TypeScript"],
             },
             {
               id: "typescript-41",
-              titulo: "39 - Compilação typescript (build / transpilação)",
+              titulo: "Compilação typescript (build / transpilação)",
               tipo: "video",
               url: "https://youtu.be/5JDT_QrhB8c",
               youtubeId: "5JDT_QrhB8c",
               canal: "Rincko Dev",
               descricao:
-                "Aula 41 de 43 da playlist “TypeScript”, de Rincko Dev.",
+                "Vídeo 41 de 43 da série “TypeScript”, de Rincko Dev.",
               tags: ["TypeScript"],
             },
             {
               id: "typescript-42",
-              titulo: "40 - Concluindo (final)",
+              titulo: "Concluindo (final)",
               tipo: "video",
               url: "https://youtu.be/fVNYPH6PUwc",
               youtubeId: "fVNYPH6PUwc",
               canal: "Rincko Dev",
               descricao:
-                "Aula 42 de 43 da playlist “TypeScript”, de Rincko Dev.",
+                "Vídeo 42 de 43 da série “TypeScript”, de Rincko Dev.",
               tags: ["TypeScript"],
             },
             {
               id: "typescript-43",
-              titulo: "41 - Agora o node.js roda typescript nativamente (.ts imports)",
+              titulo: "Agora o node.js roda typescript nativamente (.ts imports)",
               tipo: "video",
               url: "https://youtu.be/Hbxhl-Qm9-c",
               youtubeId: "Hbxhl-Qm9-c",
               canal: "Rincko Dev",
               descricao:
-                "Aula 43 de 43 da playlist “TypeScript”, de Rincko Dev.",
+                "Vídeo 43 de 43 da série “TypeScript”, de Rincko Dev.",
               tags: ["TypeScript"],
             },
           ],
