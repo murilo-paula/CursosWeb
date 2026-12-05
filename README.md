@@ -44,7 +44,6 @@ cursosWeb/
 ├─ index.html                  # Catálogo e página inicial
 ├─ trilha.html                 # Player, módulos e aulas
 ├─ README.md
-├─ SKILL.md                    # Atalho para a skill completa
 ├─ assets/
 │  ├─ favicon.svg
 │  ├─ css/
