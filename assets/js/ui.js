@@ -113,20 +113,6 @@
     return tipo === "conceito" ? "book" : "play";
   }
 
-  function descricaoTipo(aula) {
-    if (aula.tipo === "playlist") return "Playlist do YouTube";
-    if (aula.tipo === "video") return "Vídeo do YouTube";
-    return "Leitura guiada";
-  }
-
-  function extrairIdYoutube(url) {
-    if (!url) return null;
-    const casamento = String(url).match(
-      /(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)([A-Za-z0-9_-]{6,})/
-    );
-    return casamento ? casamento[1] : null;
-  }
-
   function urlEmbed(aula) {
     if (!aula) return null;
 
@@ -175,8 +161,6 @@
     hidratarIcones,
     rotuloTipo,
     iconeTipo,
-    descricaoTipo,
-    extrairIdYoutube,
     urlEmbed,
     tempoLeitura,
   };

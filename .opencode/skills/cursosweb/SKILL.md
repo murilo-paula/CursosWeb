@@ -5,7 +5,7 @@ description: Regras para ler, validar e editar com segurança o catálogo estát
 
 # Cursos Web
 
-Plataforma estática PT-BR de trilhas gratuitas: 6 trilhas, 23 aulas. Sem framework, build, backend ou npm.
+Plataforma estática PT-BR de trilhas gratuitas: 6 trilhas, 147 aulas. Sem framework, build, backend ou npm.
 
 > **Regra nº 1:** catálogo é dado, não markup. Todo conteúdo fica em `assets/js/data.js`; nunca adicione aulas no HTML nem duplique dados.
 
@@ -46,9 +46,9 @@ trilha: { id, titulo, subtitulo?, descricao, categoriaId, nivel: "Iniciante"|"In
 modulo: { id, titulo, descricao?, aulas: [≥1] }
 aula: {
   id, titulo, tipo: "video"|"playlist"|"conceito",
-  canal: "YouTube"|"Curso em Vídeo"|"Cursos Web", descricao, tags: [1–4], nota?,
+  canal: "YouTube"|"Curso em Vídeo"|"Rincko Dev"|"Cursos Web", descricao, tags: [1–4], nota?,
   // video:     url, youtubeId
-  // playlist:  url, playlistId
+  // playlist:  url, playlistId (legado; o catálogo atual expande playlists em aulas de vídeo)
   // conceito:  conteudo: [blocos ≥1]
 }
 ```
@@ -83,7 +83,7 @@ Texto aceita só `**negrito**` e `` `código` ``; **sem HTML** e sem itálico. `
 - **Trilha:** objeto completo em `trilhas`, com categoria válida, ícone existente e ≥1 módulo; home e filtros se atualizam sozinhos. `destaque: true` → selo "Comece aqui". `imagem` opcional aponta para um SVG em `assets/img/trilhas/` e vira o banner do card.
 - **Módulo:** inserir em `modulos`; a ordem do array define numeração e progresso.
 - **Vídeo:** `tipo:"video"`, `youtubeId` extraído de `youtu.be/ID`, `watch?v=ID`, `shorts/ID` ou `embed/ID`; `url` original e `canal`.
-- **Playlist:** `tipo:"playlist"`, `playlistId` = valor de `list=`, `url` completa; sem `youtubeId`.
+- **Playlist (legado):** prefira expandir em aulas `video`, uma por vídeo. Se for inevitável, use `tipo:"playlist"`, `playlistId` = valor de `list=` e `url` completa; sem `youtubeId`.
 - **Conceito:** `tipo:"conceito"`, `canal:"Cursos Web"`, blocos na ordem introdução → subtítulos → exemplos → tabela/código → destaque.
 - **Remover:** apagar o objeto e checar links estáticos; `fundamentos` é o destino dos CTAs de `index.html`.
 - **Texto/tags:** editar livremente (não afeta progresso). O filtro de tecnologia lê apenas `trilha.tags`.
