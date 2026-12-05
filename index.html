@@ -5,6 +5,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Trilhas gratuitas de onboarding para desenvolvedores: fundamentos da web, front-end, back-end, Node.js, TypeScript, NestJS, testes e banco de dados.">
   <meta name="theme-color" content="#4f46e5">
+  <script>
+    (function () {
+      var temaSalvo = null;
+      try {
+        temaSalvo = localStorage.getItem("cursosweb:tema:v1");
+      } catch (erro) {
+        temaSalvo = null;
+      }
+      var prefereEscuro = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+      var temaInicial = temaSalvo || (prefereEscuro ? "dark" : "light");
+      document.documentElement.dataset.theme = temaInicial;
+      if (temaInicial === "dark") {
+        document.querySelector('meta[name="theme-color"]').content = "#0b1120";
+      }
+    })();
+  </script>
   <title>Cursos Web — trilhas gratuitas para desenvolvedores</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -26,6 +42,11 @@
         <a href="#trilhas">Trilhas</a>
         <a href="#como-funciona">Como funciona</a>
         <a class="botao botao-pequeno botao-secundario" href="trilha.html?id=fundamentos">Começar agora</a>
+        <button class="botao botao-pequeno botao-secundario botao-tema" type="button" data-theme-toggle aria-pressed="false" aria-label="Ativar tema escuro">
+          <span class="theme-icon-dark" data-icone="moon" aria-hidden="true"></span>
+          <span class="theme-icon-light" data-icone="sun" aria-hidden="true"></span>
+          <span data-theme-label>Escuro</span>
+        </button>
       </nav>
     </div>
   </header>
@@ -218,6 +239,7 @@
   <script src="assets/js/data.js" defer></script>
   <script src="assets/js/progresso.js" defer></script>
   <script src="assets/js/ui.js" defer></script>
+  <script src="assets/js/tema.js" defer></script>
   <script src="assets/js/app.js" defer></script>
 </body>
 </html>
