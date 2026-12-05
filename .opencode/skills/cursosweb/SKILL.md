@@ -17,6 +17,7 @@ Plataforma estática PT-BR de trilhas gratuitas: 6 trilhas, 153 aulas. Sem frame
 | `assets/js/data.js` | **fonte da verdade**: `meta`, `categorias`, `trilhas`, helpers e `validar()` |
 | `assets/js/progresso.js` | progresso em `localStorage` |
 | `assets/js/ui.js` | ícones, escape, formatação e embed do YouTube |
+| `assets/js/tema.js` | alternância e persistência do tema visual |
 | `assets/js/app.js` / `trilha.js` | renderiza home/filtros / player + sidebar |
 | `assets/css/styles.css` | tokens, componentes e responsivo |
 
@@ -32,7 +33,7 @@ node -e "global.window=global; require('./assets/js/data.js'); console.log(windo
 
 ## Arquitetura
 
-- Ordem fixa dos scripts (não reordene): `data.js` → `progresso.js` → `ui.js` → `app.js` ou `trilha.js`, todos com `defer`. `progresso.js` usa `CURSOS_WEB.achatarAulas()`.
+- Ordem fixa dos scripts (não reordene): `data.js` → `progresso.js` → `ui.js` → `tema.js` → `app.js` ou `trilha.js`, todos com `defer`. `progresso.js` usa `CURSOS_WEB.achatarAulas()`. Um script curto no `<head>` aplica a preferência de tema antes do CSS para evitar clarão.
 - Rotas: `index.html`; `trilha.html?id=<trilha>`; `&aula=<aula>` para deep link. Trilha inválida → tela de erro; aula inválida → primeira válida.
 - Globais: `CURSOS_WEB`, `Progresso`, `UI`. JS puro em IIFE, sem `import/export`.
 
@@ -78,6 +79,7 @@ Texto aceita só `**negrito**` e `` `código` ``; **sem HTML** e sem itálico. `
 - Remover aula deixa chave órfã inofensiva; não precisa limpar o `localStorage`.
 - Progresso é local à origem (protocolo + host + porta); sem login ou sincronização.
 - API: `Progresso.chaveAula/ler/estaConcluida/definirConclusao/alternarConclusao/registrarAcesso/obterUltimaAula/progressoTrilha/progressoModulo/progressoGeral/limpar`.
+- Tema é uma preferência separada em `localStorage["cursosweb:tema:v1"]`; não altera nem migra o estado de progresso.
 
 ## Receitas
 
@@ -96,8 +98,9 @@ Texto aceita só `**negrito**` e `` `código` ``; **sem HTML** e sem itálico. `
 - Sem dependências novas; externo apenas Google Fonts e YouTube (`youtube-nocookie.com`).
 - Reutilize tokens CSS (`--primaria`, `--texto`, `--borda`, `--raio-*`, `--texto-*`, `--esp-*`) e classes (`.botao*`, `.card-trilha`, `.barra`, `.tag`, `.selo*`, `.chip`). Não crie sistema visual paralelo nem edite CSS para resolver problema de dado.
 - Cards são gerados em `app.js`; não crie markup de card no HTML. A ordem visual da home segue `jornada.ordem`.
-- Módulos da trilha usam `<details>/<summary>` nativos: a seleção de uma aula deve abrir o módulo correspondente e o foco do teclado precisa permanecer visível.
-- Ícones: `compass, layout, server, terminal, shield, database, play, book, check, arrow-right, arrow-left, search, external, clock, sparkles, git-branch, users, layers, target` via `UI.icone(nome)` ou `data-icone`.
+- Módulos da trilha usam `<details>/<summary>` nativos: cada módulo precisa ser visualmente distinto, a seleção de uma aula abre o módulo correspondente e o foco do teclado permanece visível.
+- O tema manual usa `data-theme="light|dark"`, prefere o sistema quando não há escolha salva e atualiza ambas as páginas sem alterar o progresso.
+- Ícones: `compass, layout, server, terminal, shield, database, play, book, check, arrow-right, arrow-left, search, external, clock, moon, sun, sparkles, git-branch, users, layers, target` via `UI.icone(nome)` ou `data-icone`.
 - Tom direto e didático, PT-BR, sem emojis; explique siglas na primeira aparição.
 
 ## Não quebrar
@@ -114,9 +117,10 @@ Texto aceita só `**negrito**` e `` `código` ``; **sem HTML** e sem itálico. `
 - [ ] `node --check` nos JS alterados.
 - [ ] `CURSOS_WEB.validar()` → `[]`; console limpo.
 - [ ] Home: contagem, cards, busca, filtros de categoria/tecnologia e estado vazio.
+- [ ] Tema: alternância claro/escuro, preferência persistida entre páginas e cores legíveis.
 - [ ] Progresso: marcar/desmarcar, recarregar, barras e "Continue de onde parou".
-- [ ] Trilha: player/playlist/conceito, orientação/pré-requisitos da jornada, módulos expansíveis, selecionar aula abre o módulo, "Aula X de Y", "Abrir no YouTube", próxima aula, atalho de módulos no mobile e deep link.
-- [ ] Mobile ~390px e desktop ~1000–1280px sem overflow.
+- [ ] Trilha: player/playlist/conceito, orientação/pré-requisitos da jornada, módulos expansíveis, selecionar aula abre o módulo, "Aula X de Y", "Abrir no YouTube", aula anterior/próxima, atalho de módulos no mobile e deep link.
+- [ ] Mobile ~390px e desktop ~1000–1920px sem overflow; na página de trilha, usar a largura disponível sem esticar a home.
 - [ ] Sem placeholder ou link quebrado; README/skill atualizados se a arquitetura mudou.
 
 ## Limites

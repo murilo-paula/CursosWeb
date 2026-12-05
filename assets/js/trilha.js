@@ -82,6 +82,7 @@
     conceito: document.getElementById("conceito-conteudo"),
     nota: document.getElementById("aula-nota"),
     notaTexto: document.getElementById("aula-nota-texto"),
+    btnAnterior: document.getElementById("btn-anterior"),
     btnConcluir: document.getElementById("btn-concluir"),
     linkYoutube: document.getElementById("link-youtube"),
     btnProxima: document.getElementById("btn-proxima"),
@@ -185,7 +186,10 @@
         return `
           <details class="modulo" data-modulo-bloco="${UI.escapar(modulo.id)}">
             <summary class="modulo-topo">
-              <span class="modulo-numero">${String(indice + 1).padStart(2, "0")}</span>
+              <span class="modulo-identificador" aria-hidden="true">
+                <span>Módulo</span>
+                <strong>${String(indice + 1).padStart(2, "0")}</strong>
+              </span>
               <span class="modulo-cabecalho">
                 <span class="modulo-titulo">
                   <strong>${UI.escapar(modulo.titulo)}</strong>
@@ -454,6 +458,12 @@
     el.linkYoutube.hidden = !temLink;
     if (temLink) el.linkYoutube.href = aula.url;
 
+    const anterior = obterAulaAnterior();
+    el.btnAnterior.disabled = !anterior;
+    el.btnAnterior.innerHTML = `${UI.icone("arrow-left")} ${
+      anterior && anterior.aula.tipo === "video" ? "Vídeo anterior" : "Aula anterior"
+    }`;
+
     const proxima = obterProximaAula();
     el.btnProxima.disabled = !proxima;
     el.btnProxima.innerHTML = proxima
@@ -461,6 +471,17 @@
       : `Fim da trilha ${UI.icone("check")}`;
 
     atualizarBotaoConclusao();
+  }
+
+  function obterAulaAnterior() {
+    if (!atual) return null;
+
+    const indice = aulasPlanas.findIndex(
+      (item) => item.modulo.id === atual.modulo.id && item.aula.id === atual.aula.id
+    );
+
+    if (indice <= 0) return null;
+    return aulasPlanas[indice - 1];
   }
 
   function obterProximaAula() {
@@ -571,6 +592,11 @@
         atual.aula.titulo
       }`;
     }
+  });
+
+  el.btnAnterior.addEventListener("click", () => {
+    const anterior = obterAulaAnterior();
+    if (anterior) selecionarAula(anterior.aula.id, { rolar: true });
   });
 
   el.btnProxima.addEventListener("click", () => {
