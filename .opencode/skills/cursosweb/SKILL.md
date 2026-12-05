@@ -120,7 +120,7 @@ Texto aceita só `**negrito**` e `` `código` ``; **sem HTML** e sem itálico. `
 - [ ] Tema: alternância claro/escuro, preferência persistida entre páginas e cores legíveis.
 - [ ] Progresso: marcar/desmarcar, recarregar, barras e "Continue de onde parou".
 - [ ] Trilha: player/playlist/conceito, orientação/pré-requisitos da jornada, módulos expansíveis, selecionar aula abre o módulo, "Aula X de Y", "Abrir no YouTube", aula anterior/próxima, atalho de módulos no mobile e deep link.
-- [ ] Mobile ~390px e desktop ~1000–1280px sem overflow.
+- [ ] Mobile ~390px e desktop ~1000–1920px sem overflow; na página de trilha, usar a largura disponível sem esticar a home.
 - [ ] Sem placeholder ou link quebrado; README/skill atualizados se a arquitetura mudou.
 
 ## Limites

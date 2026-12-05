@@ -1402,6 +1402,7 @@ ol {
 /* 5. Página da trilha ------------------------------------------------------ */
 
 .pagina-trilha {
+  --max: 1800px;
   background: var(--fundo);
 }
 
@@ -1607,9 +1608,9 @@ ol {
 
 .curso-layout {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 384px;
+  grid-template-columns: minmax(0, 1fr) minmax(380px, 32%);
   align-items: start;
-  gap: 26px;
+  gap: clamp(20px, 2vw, 36px);
   padding-top: 34px;
   padding-bottom: 72px;
 }
