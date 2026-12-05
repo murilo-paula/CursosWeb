@@ -5,6 +5,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Trilha de cursos gratuitos do Cursos Web: assista às aulas, leia os conceitos e acompanhe seu progresso.">
   <meta name="theme-color" content="#4f46e5">
+  <script>
+    (function () {
+      var temaSalvo = null;
+      try {
+        temaSalvo = localStorage.getItem("cursosweb:tema:v1");
+      } catch (erro) {
+        temaSalvo = null;
+      }
+      var prefereEscuro = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+      var temaInicial = temaSalvo || (prefereEscuro ? "dark" : "light");
+      document.documentElement.dataset.theme = temaInicial;
+      if (temaInicial === "dark") {
+        document.querySelector('meta[name="theme-color"]').content = "#0b1120";
+      }
+    })();
+  </script>
   <title>Trilha — Cursos Web</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -28,6 +44,11 @@
           <span data-icone="arrow-left" aria-hidden="true"></span>
           Catálogo
         </a>
+        <button class="botao botao-pequeno botao-secundario botao-tema" type="button" data-theme-toggle aria-pressed="false" aria-label="Ativar tema escuro">
+          <span class="theme-icon-dark" data-icone="moon" aria-hidden="true"></span>
+          <span class="theme-icon-light" data-icone="sun" aria-hidden="true"></span>
+          <span data-theme-label>Escuro</span>
+        </button>
       </nav>
     </div>
   </header>
@@ -113,6 +134,10 @@
             </div>
 
             <div class="aula-acoes">
+              <button class="botao botao-secundario" id="btn-anterior" type="button" disabled>
+                <span data-icone="arrow-left" aria-hidden="true"></span>
+                Aula anterior
+              </button>
               <button class="botao botao-secundario" id="btn-concluir" type="button"></button>
               <a class="botao botao-secundario" id="link-youtube" href="#" target="_blank" rel="noopener noreferrer" hidden>
                 Abrir no YouTube
@@ -159,6 +184,7 @@
   <script src="assets/js/data.js" defer></script>
   <script src="assets/js/progresso.js" defer></script>
   <script src="assets/js/ui.js" defer></script>
+  <script src="assets/js/tema.js" defer></script>
   <script src="assets/js/trilha.js" defer></script>
 </body>
 </html>

@@ -4,8 +4,8 @@ Plataforma estática de trilhas gratuitas para o onboarding e o estudo de desenv
 
 ## O que está incluído
 
-- **Página inicial** com visão geral, progresso geral, busca por texto, filtro por categoria e por tecnologia, cards de trilha e faixa “Continue de onde parou”.
-- **Página de trilha** com player embutido do YouTube, módulos expansíveis, orientação de etapa e pré-requisitos, atividades conceituais, marcação de conclusão, progresso e navegação para a próxima aula.
+- **Página inicial** com visão geral, progresso geral, busca, filtros, cards por etapa, faixa “Continue de onde parou” e alternância de tema claro/escuro.
+- **Página de trilha** com player embutido, módulos visualmente separados e expansíveis, orientação de etapa e pré-requisitos, atividades conceituais, conclusão, progresso e navegação entre aulas anterior/próxima.
 - **Progresso persistente** em `localStorage`, com chave versionada e deep links por aula (`trilha.html?id=...&aula=...`).
 - **Catálogo desacoplado** em JavaScript estruturado: trilhas → módulos → aulas → tags.
 - **Skill para outras IAs** em `.opencode/skills/cursosweb/SKILL.md`, documentando schema, convenções e regras para editar sem quebrar a navegação ou o progresso.
@@ -55,6 +55,7 @@ cursosWeb/
 │     ├─ data.js               # Catálogo + helpers + validação
 │     ├─ progresso.js          # localStorage e cálculos de progresso
 │     ├─ ui.js                 # Ícones, escape, formatação e embeds
+│     ├─ tema.js               # Alternância e persistência do tema visual
 │     ├─ app.js                # Página inicial
 │     └─ trilha.js             # Página da trilha
 └─ .opencode/
@@ -140,6 +141,12 @@ O resultado esperado é `[]`. A validação também roda automaticamente no cons
 - Cada aula concluída gera uma chave `trilhaId/moduloId/aulaId`.
 - O progresso é recalculado a partir do catálogo atual; chaves órfãs são ignoradas.
 - Abrir o site por `file://` e por `http://localhost` cria progressos separados.
+
+## Tema visual
+
+- O botão no cabeçalho alterna entre tema claro e escuro nas duas páginas.
+- Sem preferência salva, o site acompanha a configuração de aparência do sistema.
+- A escolha manual é armazenada separadamente em `localStorage["cursosweb:tema:v1"]` e vale para todas as páginas desta origem.
 
 ## Observações de conteúdo
 
