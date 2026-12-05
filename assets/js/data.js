@@ -23,7 +23,7 @@ window.CURSOS_WEB = {
     versao: "1.0.0",
     descricao: "Trilhas gratuitas de onboarding para desenvolvedores.",
     storageKey: "cursosweb:progresso:v1",
-    atualizadoEm: "2026-12-04",
+    atualizadoEm: "2026-12-05",
   },
 
   categorias: [
@@ -80,6 +80,13 @@ window.CURSOS_WEB = {
       icone: "compass",
       imagem: "assets/img/trilhas/fundamentos.svg",
       destaque: true,
+      jornada: {
+        ordem: 1,
+        etapa: "Base da web",
+        prerequisitos: [],
+        foco: "Entender a web, HTML, CSS e versionamento antes de escolher uma especialidade.",
+        limite: "A série de HTML/CSS cobre uma introdução; não substitui prática com JavaScript no navegador, acessibilidade e projetos completos.",
+      },
       tags: ["HTML", "CSS", "Git", "GitHub", "HTTP", "IA"],
       modulos: [
         {
@@ -751,6 +758,58 @@ window.CURSOS_WEB = {
             },
           ],
         },
+        {
+          id: "pratica-web",
+          titulo: "Prática guiada: página responsiva",
+          descricao: "Uma entrega pequena para consolidar HTML, CSS, acessibilidade e Git.",
+          aulas: [
+            {
+              id: "projeto-pagina-responsiva",
+              titulo: "Projeto guiado: página de apresentação",
+              tipo: "conceito",
+              canal: "Cursos Web",
+              descricao: "Transforme os fundamentos em uma entrega que você consiga explicar e revisar.",
+              tags: ["HTML", "CSS", "Acessibilidade", "Git"],
+              conteudo: [
+                {
+                  tipo: "paragrafo",
+                  texto: "Este roteiro é uma atividade prática, não um curso completo. Crie uma página de apresentação pessoal ou de um projeto usando apenas HTML e CSS, sem copiar uma solução pronta.",
+                },
+                {
+                  tipo: "subtitulo",
+                  texto: "Requisitos mínimos",
+                },
+                {
+                  tipo: "lista",
+                  itens: [
+                    "Use títulos em ordem, landmarks semânticos, links com propósito claro e imagens com texto alternativo quando necessário.",
+                    "Organize o conteúdo em seções com navegação por âncoras.",
+                    "Aplique CSS externo e faça o layout funcionar em uma tela estreita e em uma tela larga.",
+                    "Versione em commits pequenos e escreva um README com objetivo, como abrir e decisões tomadas.",
+                  ],
+                },
+                {
+                  tipo: "subtitulo",
+                  texto: "Revise antes de considerar concluído",
+                },
+                {
+                  tipo: "lista",
+                  itens: [
+                    "Consigo navegar usando apenas o teclado?",
+                    "O conteúdo continua legível sem depender de cor ou hover?",
+                    "Há rolagem horizontal indesejada em 390 px?",
+                    "Consigo explicar cada regra CSS e cada elemento HTML que usei?",
+                  ],
+                },
+                {
+                  tipo: "destaque",
+                  titulo: "Critério de aprendizagem",
+                  texto: "Peça uma revisão a outra pessoa e registre pelo menos uma melhoria de acessibilidade, uma de responsividade e uma de clareza semântica.",
+                },
+              ],
+            },
+          ],
+        },
       ],
     },
 
@@ -768,6 +827,13 @@ window.CURSOS_WEB = {
       icone: "layout",
       imagem: "assets/img/trilhas/frontend.svg",
       destaque: false,
+      jornada: {
+        ordem: 3,
+        etapa: "Interfaces",
+        prerequisitos: ["fundamentos", "node-typescript"],
+        foco: "Experimentar componentes, estado e estilos utilitários depois de HTML, CSS e JavaScript.",
+        limite: "Há apenas uma aula introdutória de React e uma de Tailwind; esta trilha não forma, sozinha, um desenvolvedor front-end pronto para produção.",
+      },
       tags: ["React", "Tailwind CSS", "Componentes", "CSS"],
       modulos: [
         {
@@ -806,6 +872,60 @@ window.CURSOS_WEB = {
             },
           ],
         },
+        {
+          id: "pratica-interface",
+          titulo: "Prática guiada: interface com React",
+          descricao: "Aplicar componentes, props, estado e responsividade em uma pequena interface.",
+          aulas: [
+            {
+              id: "projeto-interface-react",
+              titulo: "Projeto guiado: catálogo filtrável",
+              tipo: "conceito",
+              canal: "Cursos Web",
+              descricao: "Um exercício de consolidação para acompanhar as aulas introdutórias de React e Tailwind.",
+              tags: ["React", "Tailwind CSS", "Estado", "Acessibilidade"],
+              conteudo: [
+                {
+                  tipo: "paragrafo",
+                  texto: "Construa uma interface de catálogo pequena, com dados locais e filtros. O objetivo é praticar a decomposição da tela e o fluxo de dados; não é necessário conectar a uma API.",
+                },
+                {
+                  tipo: "subtitulo",
+                  texto: "Divida em entregas",
+                },
+                {
+                  tipo: "lista",
+                  ordenada: true,
+                  itens: [
+                    "Desenhe a tela e identifique componentes que podem ser reutilizados.",
+                    "Passe os dados por props e mantenha o estado do filtro no menor componente que o controla.",
+                    "Implemente busca ou filtro por categoria e inclua estados de carregamento vazio e sem resultados.",
+                    "Aplique estilos responsivos e verifique foco visível, rótulos e navegação por teclado.",
+                    "Registre no README o que é estado, o que é prop e como a interface responde a cada interação.",
+                  ],
+                },
+                {
+                  tipo: "subtitulo",
+                  texto: "Critérios de revisão",
+                },
+                {
+                  tipo: "lista",
+                  itens: [
+                    "Cada componente tem uma responsabilidade compreensível.",
+                    "Os resultados são derivados dos dados e do filtro, sem duplicar estado desnecessário.",
+                    "O filtro funciona com teclado e tem um rótulo acessível.",
+                    "A tela continua usável em celular e desktop.",
+                  ],
+                },
+                {
+                  tipo: "destaque",
+                  titulo: "Escopo honesto",
+                  texto: "Este projeto não cobre roteamento, testes, chamadas de API, formulários complexos nem publicação. Trate esses temas como próximos passos, não como habilidades já concluídas.",
+                },
+              ],
+            },
+          ],
+        },
       ],
     },
 
@@ -823,6 +943,13 @@ window.CURSOS_WEB = {
       icone: "server",
       imagem: "assets/img/trilhas/backend-apis.svg",
       destaque: false,
+      jornada: {
+        ordem: 4,
+        etapa: "Serviços e APIs",
+        prerequisitos: ["fundamentos", "node-typescript"],
+        foco: "Ler contratos HTTP e entender o caminho de uma requisição antes de construir serviços.",
+        limite: "É uma introdução curta: faltam prática de CRUD, validação, autenticação, persistência e testes automatizados.",
+      },
       tags: ["API", "HTTP", "REST", "npm", "Back-end"],
       modulos: [
         {
@@ -951,6 +1078,52 @@ window.CURSOS_WEB = {
                 },
               ],
             },
+            {
+              id: "api-tarefas-pratica",
+              titulo: "Exercício guiado: desenhe uma API de tarefas",
+              tipo: "conceito",
+              canal: "Cursos Web",
+              descricao: "Planeje o contrato e os casos de erro de uma API antes de implementá-la.",
+              tags: ["API", "HTTP", "Validação", "Documentação"],
+              conteudo: [
+                {
+                  tipo: "paragrafo",
+                  texto: "Antes de abrir o editor, escreva uma especificação curta para uma API de tarefas. O exercício treina comunicação e decisões de contrato; não pressupõe framework nem banco específico.",
+                },
+                {
+                  tipo: "subtitulo",
+                  texto: "Defina o recurso e as operações",
+                },
+                {
+                  tipo: "lista",
+                  itens: [
+                    "Escolha os campos de uma tarefa e marque quais são obrigatórios.",
+                    "Especifique operações para listar, consultar uma tarefa, criar, atualizar parcialmente e remover.",
+                    "Para cada operação, anote verbo, caminho, entrada, resposta de sucesso e status HTTP.",
+                    "Defina o que acontece quando o identificador não existe, os dados são inválidos ou o servidor falha.",
+                    "Escreva um exemplo de requisição e resposta para a documentação.",
+                  ],
+                },
+                {
+                  tipo: "subtitulo",
+                  texto: "Revise o desenho",
+                },
+                {
+                  tipo: "lista",
+                  itens: [
+                    "Uma pessoa consegue usar a API sem perguntar como chamar cada rota?",
+                    "Erros têm formato consistente e não revelam detalhes internos?",
+                    "O contrato separa validação de entrada das regras de negócio?",
+                    "Você consegue listar testes para os caminhos de sucesso e erro?",
+                  ],
+                },
+                {
+                  tipo: "destaque",
+                  titulo: "Próximo passo",
+                  texto: "Implemente somente depois de revisar o contrato com alguém. O catálogo não traz aqui uma implementação completa de CRUD, autenticação ou persistência — esses assuntos precisam de prática orientada no projeto e no time.",
+                },
+              ],
+            },
           ],
         },
       ],
@@ -970,6 +1143,13 @@ window.CURSOS_WEB = {
       icone: "terminal",
       imagem: "assets/img/trilhas/node-typescript.svg",
       destaque: false,
+      jornada: {
+        ordem: 2,
+        etapa: "Programação com JavaScript",
+        prerequisitos: ["fundamentos"],
+        foco: "Consolidar lógica e JavaScript no Node.js; depois avançar para tipos e projetos com TypeScript.",
+        limite: "É a base de programação mais extensa do catálogo, mas não cobre por si só engenharia de software, testes e operação de uma aplicação real.",
+      },
       tags: ["Node.js", "JavaScript", "TypeScript", "npm"],
       modulos: [
         {
@@ -1003,7 +1183,7 @@ window.CURSOS_WEB = {
             },
             {
               id: "js-node-02",
-              titulo: "Passos Inicias",
+              titulo: "Passos Iniciais",
               tipo: "video",
               url: "https://youtu.be/BybQKM6dNSk",
               youtubeId: "BybQKM6dNSk",
@@ -1398,17 +1578,6 @@ window.CURSOS_WEB = {
               tags: ["JavaScript", "Node.js"],
             },
             {
-              id: "js-node-38",
-              titulo: "Concluindo - Final",
-              tipo: "video",
-              url: "https://youtu.be/hyMbq76tLKI",
-              youtubeId: "hyMbq76tLKI",
-              canal: "Rincko Dev",
-              descricao:
-                "Vídeo 38 de 43 da série “JavaScript e Node.js”, de Rincko Dev.",
-              tags: ["JavaScript", "Node.js"],
-            },
-            {
               id: "js-node-39",
               titulo: "Arrays - push pop shift unshift fill",
               tipo: "video",
@@ -1454,7 +1623,7 @@ window.CURSOS_WEB = {
             },
             {
               id: "js-node-43",
-              titulo: "Arrays - splice slice concact flat keys values entries",
+              titulo: "Arrays - splice slice concat flat keys values entries",
               tipo: "video",
               url: "https://youtu.be/3A_jPSFl3lg",
               youtubeId: "3A_jPSFl3lg",
@@ -1462,6 +1631,71 @@ window.CURSOS_WEB = {
               descricao:
                 "Vídeo 43 de 43 da série “JavaScript e Node.js”, de Rincko Dev.",
               tags: ["JavaScript", "Node.js"],
+            },
+            {
+              id: "js-node-38",
+              titulo: "Encerramento do curso",
+              tipo: "video",
+              url: "https://youtu.be/hyMbq76tLKI",
+              youtubeId: "hyMbq76tLKI",
+              canal: "Rincko Dev",
+              descricao:
+                "Encerramento da série após as aulas complementares sobre arrays.",
+              tags: ["JavaScript", "Node.js"],
+            },
+          ],
+        },
+        {
+          id: "pratica-javascript",
+          titulo: "Prática guiada: JavaScript no Node.js",
+          descricao: "Consolidar funções, arrays, módulos, assincronismo e tratamento de erros.",
+          aulas: [
+            {
+              id: "projeto-lista-tarefas-node",
+              titulo: "Projeto guiado: lista de tarefas em linha de comando",
+              tipo: "conceito",
+              canal: "Cursos Web",
+              descricao: "Um exercício incremental para aplicar os fundamentos de JavaScript antes de avançar para TypeScript.",
+              tags: ["JavaScript", "Node.js", "Módulos", "Async"],
+              conteudo: [
+                {
+                  tipo: "paragrafo",
+                  texto: "Crie uma pequena aplicação de terminal para registrar, listar, concluir e remover tarefas. Comece usando dados em memória; só adicione persistência em arquivo se já souber explicar os módulos e os erros envolvidos.",
+                },
+                {
+                  tipo: "subtitulo",
+                  texto: "Construa em etapas",
+                },
+                {
+                  tipo: "lista",
+                  ordenada: true,
+                  itens: [
+                    "Modele uma tarefa com identificador, descrição e estado de conclusão.",
+                    "Separe a leitura dos argumentos do terminal da lógica que manipula a lista.",
+                    "Implemente as operações com funções pequenas e escolha métodos de array adequados.",
+                    "Trate comando desconhecido, identificador inexistente e entrada vazia sem encerrar com erro confuso.",
+                    "Se persistir dados, encapsule leitura e gravação e trate falha de arquivo.",
+                  ],
+                },
+                {
+                  tipo: "subtitulo",
+                  texto: "Critérios de conclusão",
+                },
+                {
+                  tipo: "lista",
+                  itens: [
+                    "As regras funcionam sem depender da interface de terminal.",
+                    "Há exemplos de uso no README e commits que contam a evolução.",
+                    "Você consegue explicar os fluxos síncronos e assíncronos, se houver.",
+                    "Teste manualmente sucesso, dados vazios, comando inválido e tarefa inexistente.",
+                  ],
+                },
+                {
+                  tipo: "destaque",
+                  titulo: "Antes de seguir",
+                  texto: "Faça uma revisão do próprio código e anote dúvidas. Esta atividade não substitui testes automatizados, persistência de produção, APIs ou TypeScript; ela cria uma base para esses próximos passos.",
+                },
+              ],
             },
           ],
         },
@@ -1836,17 +2070,6 @@ window.CURSOS_WEB = {
               tags: ["TypeScript"],
             },
             {
-              id: "typescript-32",
-              titulo: "NonNullable",
-              tipo: "video",
-              url: "https://youtu.be/em7Ir2bRwhA",
-              youtubeId: "em7Ir2bRwhA",
-              canal: "Rincko Dev",
-              descricao:
-                "Vídeo 32 de 43 da série “TypeScript”, de Rincko Dev.",
-              tags: ["TypeScript"],
-            },
-            {
               id: "typescript-33",
               titulo: "Extract",
               tipo: "video",
@@ -1854,7 +2077,18 @@ window.CURSOS_WEB = {
               youtubeId: "2Vb8C5-KnE0",
               canal: "Rincko Dev",
               descricao:
-                "Vídeo 33 de 43 da série “TypeScript”, de Rincko Dev.",
+                "Episódio 30 da série “TypeScript”, de Rincko Dev.",
+              tags: ["TypeScript"],
+            },
+            {
+              id: "typescript-32",
+              titulo: "NonNullable",
+              tipo: "video",
+              url: "https://youtu.be/em7Ir2bRwhA",
+              youtubeId: "em7Ir2bRwhA",
+              canal: "Rincko Dev",
+              descricao:
+                "Episódio 31 da série “TypeScript”, de Rincko Dev.",
               tags: ["TypeScript"],
             },
             {
@@ -1986,6 +2220,13 @@ window.CURSOS_WEB = {
       icone: "shield",
       imagem: "assets/img/trilhas/nestjs-qualidade.svg",
       destaque: false,
+      jornada: {
+        ordem: 6,
+        etapa: "Especialização e qualidade",
+        prerequisitos: ["node-typescript", "backend-apis", "dados-orm"],
+        foco: "Conhecer NestJS, segurança básica e vocabulário de testes depois de entender APIs e persistência.",
+        limite: "Uma aula por assunto é apenas uma visão geral; segurança, testes e NestJS exigem estudo e prática adicionais.",
+      },
       tags: ["NestJS", "Testes", "Segurança", "TypeScript"],
       modulos: [
         {
@@ -2115,6 +2356,52 @@ window.CURSOS_WEB = {
                 },
               ],
             },
+            {
+              id: "exercicio-casos-de-teste",
+              titulo: "Exercício guiado: casos de teste para uma API",
+              tipo: "conceito",
+              canal: "Cursos Web",
+              descricao: "Transforme requisitos e falhas comuns em uma matriz de testes verificável.",
+              tags: ["Testes", "API", "Qualidade"],
+              conteudo: [
+                {
+                  tipo: "paragrafo",
+                  texto: "Use a API de tarefas desenhada na trilha de Back-end & APIs. Sem escolher uma biblioteca de testes, escreva primeiro os casos que precisam ser protegidos e classifique cada um pelo nível adequado.",
+                },
+                {
+                  tipo: "subtitulo",
+                  texto: "Monte a matriz",
+                },
+                {
+                  tipo: "lista",
+                  itens: [
+                    "Unitário: regra de validação de campos e transição de estado da tarefa.",
+                    "Integração: endpoint, validação, regra e repositório trabalhando juntos com dependências controladas.",
+                    "E2E: o fluxo principal de criar, listar e concluir uma tarefa pela interface ou cliente HTTP.",
+                    "Para cada caso, registre preparação, ação, resultado esperado e se altera dados.",
+                    "Inclua entradas inválidas, recurso inexistente e falha de dependência sem expor detalhes internos.",
+                  ],
+                },
+                {
+                  tipo: "subtitulo",
+                  texto: "Revise a utilidade",
+                },
+                {
+                  tipo: "lista",
+                  itens: [
+                    "O teste falha quando a regra correspondente é removida?",
+                    "O teste verifica comportamento observável, não detalhes privados da implementação?",
+                    "Os testes de integração limpam ou isolam os dados?",
+                    "O conjunto é rápido o bastante para rodar com frequência?",
+                  ],
+                },
+                {
+                  tipo: "destaque",
+                  titulo: "Importante",
+                  texto: "Esta matriz é um plano de estudo, não prova de domínio de testes. Implemente os casos no framework usado pela equipe e peça revisão de alguém que conheça a arquitetura do projeto.",
+                },
+              ],
+            },
           ],
         },
       ],
@@ -2134,6 +2421,13 @@ window.CURSOS_WEB = {
       icone: "database",
       imagem: "assets/img/trilhas/dados-orm.svg",
       destaque: false,
+      jornada: {
+        ordem: 5,
+        etapa: "Dados e persistência",
+        prerequisitos: ["node-typescript", "backend-apis"],
+        foco: "Relacionar SQL e modelagem com acesso a dados pelo Prisma, após estudar APIs.",
+        limite: "Há uma introdução a SQL e uma ao Prisma; isso não basta para dominar modelagem, migrations, transações ou otimização.",
+      },
       tags: ["SQL", "PostgreSQL", "MySQL", "Prisma", "ORM"],
       modulos: [
         {
@@ -2171,6 +2465,60 @@ window.CURSOS_WEB = {
               tags: ["MySQL", "SQL", "Banco de dados"],
               nota:
                 "Embora o stack principal do time use PostgreSQL/psql, este curso é excelente para fundamentos de SQL e modelagem. Os conceitos são transferíveis; ajuste pequenas diferenças de sintaxe ao praticar no PostgreSQL.",
+            },
+          ],
+        },
+        {
+          id: "pratica-dados",
+          titulo: "Prática guiada: persistência de tarefas",
+          descricao: "Planeje o modelo e as consultas antes de ligar a API a um banco.",
+          aulas: [
+            {
+              id: "projeto-modelagem-tarefas",
+              titulo: "Projeto guiado: modelo relacional para tarefas",
+              tipo: "conceito",
+              canal: "Cursos Web",
+              descricao: "Um exercício de modelagem para acompanhar a introdução a SQL e Prisma.",
+              tags: ["SQL", "Modelagem", "Prisma", "PostgreSQL"],
+              conteudo: [
+                {
+                  tipo: "paragrafo",
+                  texto: "Desenhe a persistência para uma API de tarefas. Comece pelo domínio e pelas relações; depois registre consultas que a aplicação precisará fazer. Não escolha tipos ou sintaxe antes de identificar os dados e regras.",
+                },
+                {
+                  tipo: "subtitulo",
+                  texto: "Roteiro",
+                },
+                {
+                  tipo: "lista",
+                  ordenada: true,
+                  itens: [
+                    "Liste entidades, atributos obrigatórios e relações; justifique cada chave primária.",
+                    "Identifique restrições que precisam ser garantidas também pelo banco, como unicidade ou referência válida.",
+                    "Escreva em linguagem natural as consultas para listar tarefas, filtrar por estado e buscar uma tarefa.",
+                    "Pense no que deve acontecer se uma gravação relacionada falhar e onde uma transação seria necessária.",
+                    "Descreva como uma migration poderia criar e depois alterar esse modelo.",
+                  ],
+                },
+                {
+                  tipo: "subtitulo",
+                  texto: "Compare SQL e ORM",
+                },
+                {
+                  tipo: "lista",
+                  itens: [
+                    "Rascunhe a consulta SQL e a operação equivalente no Prisma.",
+                    "Confira se a consulta retorna apenas os campos necessários.",
+                    "Planeje dados de teste e uma forma segura de limpar o ambiente de desenvolvimento.",
+                    "Anote diferenças de sintaxe entre MySQL e PostgreSQL em vez de assumir que são idênticos.",
+                  ],
+                },
+                {
+                  tipo: "destaque",
+                  titulo: "Escopo",
+                  texto: "Este roteiro não cobre índices, tuning, replicação, backup ou operação de banco. Pratique no banco usado pela equipe e revise o modelo com alguém experiente antes de tratar dados reais.",
+                },
+              ],
             },
           ],
         },
@@ -2244,6 +2592,8 @@ window.CURSOS_WEB = {
   function validar() {
     const problemas = [];
     const trailIds = new Set();
+    const idsTrilhas = new Set(dados.trilhas.map((trilha) => trilha.id));
+    const ordensJornada = new Set();
     const categorias = new Set(dados.categorias.map((categoria) => categoria.id));
     const chavesDeAula = new Set();
 
@@ -2255,6 +2605,33 @@ window.CURSOS_WEB = {
       trailIds.add(trilha.id);
 
       if (!trilha.titulo) problemas.push(`${ondeTrilha}: falta o campo "titulo".`);
+      if (
+        !trilha.jornada ||
+        !Number.isInteger(trilha.jornada.ordem) ||
+        trilha.jornada.ordem < 1 ||
+        !trilha.jornada.etapa
+      ) {
+        problemas.push(`${ondeTrilha}: informe jornada com ordem e etapa.`);
+      } else {
+        if (ordensJornada.has(trilha.jornada.ordem)) {
+          problemas.push(`${ondeTrilha}: a ordem ${trilha.jornada.ordem} da jornada está duplicada.`);
+        }
+        ordensJornada.add(trilha.jornada.ordem);
+
+        if (!Array.isArray(trilha.jornada.prerequisitos)) {
+          problemas.push(`${ondeTrilha}: jornada.prerequisitos precisa ser uma lista.`);
+        } else {
+          trilha.jornada.prerequisitos.forEach((id) => {
+            if (!idsTrilhas.has(id)) {
+              problemas.push(`${ondeTrilha}: pré-requisito "${id}" não aponta para uma trilha existente.`);
+            }
+          });
+        }
+
+        if (!trilha.jornada.foco || !trilha.jornada.limite) {
+          problemas.push(`${ondeTrilha}: informe foco e limite do conteúdo na jornada.`);
+        }
+      }
       if (
         trilha.imagem != null &&
         (typeof trilha.imagem !== "string" || !trilha.imagem.startsWith("assets/img/trilhas/"))

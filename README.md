@@ -5,7 +5,7 @@ Plataforma estática de trilhas gratuitas para o onboarding e o estudo de desenv
 ## O que está incluído
 
 - **Página inicial** com visão geral, progresso geral, busca por texto, filtro por categoria e por tecnologia, cards de trilha e faixa “Continue de onde parou”.
-- **Página de trilha** com player embutido do YouTube, lista de módulos, aulas conceituais, marcação de aula concluída, progresso por módulo/trilha e navegação para a próxima aula.
+- **Página de trilha** com player embutido do YouTube, módulos expansíveis, orientação de etapa e pré-requisitos, atividades conceituais, marcação de conclusão, progresso e navegação para a próxima aula.
 - **Progresso persistente** em `localStorage`, com chave versionada e deep links por aula (`trilha.html?id=...&aula=...`).
 - **Catálogo desacoplado** em JavaScript estruturado: trilhas → módulos → aulas → tags.
 - **Skill para outras IAs** em `.opencode/skills/cursosweb/SKILL.md`, documentando schema, convenções e regras para editar sem quebrar a navegação ou o progresso.
@@ -21,20 +21,19 @@ Plataforma estática de trilhas gratuitas para o onboarding e o estudo de desenv
 
 ## Como rodar
 
-O projeto fica em:
+Use um servidor estático local para que o `localStorage` tenha uma origem estável. Na raiz do projeto:
 
-```text
-C:\Users\Notebook\Documents\cursosWeb
+```bash
+python3 -m http.server 4173
 ```
 
-Recomendado: use um servidor local para que o `localStorage` tenha uma origem estável.
+Ou, se já tiver o `serve` disponível:
 
-```powershell
-cd C:\Users\Notebook\Documents\cursosWeb
+```bash
 npx --yes serve . -l 4173
 ```
 
-Abra **http://localhost:4173**.
+Abra **http://localhost:4173**. O catálogo não precisa de etapa de build ou instalação de dependências.
 
 Também funciona abrir `index.html` diretamente no navegador. Nesse caso, o progresso fica associado à origem `file://`, que é diferente da origem do servidor local.
 
@@ -66,16 +65,31 @@ cursosWeb/
 
 ## Catálogo inicial
 
-| Trilha | Módulos | Aulas | Destaques |
+| Trilha | Módulos | Aulas | Papel no caminho |
 | --- | --- | --- | --- |
-| Fundamentos da Web | 4 | 45 | 41 vídeos de HTML/CSS do Guanabara, Git/GitHub, GitFlow, conteúdo sobre web/APIs/HTTP e IA |
-| Front-end na prática | 2 | 2 | React do zero e Tailwind CSS |
-| Back-end & APIs | 3 | 6 | Gerenciador de pacotes, API, HTTP, verbos, documentação e caminho de uma requisição |
-| Node.js & TypeScript | 2 | 89 | Node.js, 43 vídeos de JS/Node e 43 de TypeScript |
-| NestJS, Testes & Segurança | 3 | 3 | NestJS, segurança e aula conceitual de testes unitário/integração/E2E |
-| Banco de Dados & ORM | 2 | 2 | Prisma ORM e curso de MySQL com nota sobre PostgreSQL/psql |
+| Fundamentos da Web | 5 | 46 | Base de web, HTML/CSS, Git e prática guiada de página responsiva |
+| Node.js & TypeScript | 3 | 90 | Base de programação; JavaScript antes de TypeScript, com exercício de terminal |
+| Front-end na prática | 3 | 3 | Introdução a React/Tailwind e projeto guiado de interface |
+| Back-end & APIs | 3 | 7 | Introdução a HTTP/APIs e exercício de desenho de contrato |
+| Banco de Dados & ORM | 3 | 3 | Introdução a SQL/Prisma e prática de modelagem |
+| NestJS, Testes & Segurança | 3 | 4 | Especialização introdutória e matriz de testes para praticar |
 
-Total atual: **6 trilhas, 16 módulos e 147 aulas**.
+Total atual: **6 trilhas, 20 módulos e 153 aulas**, incluindo seis roteiros próprios de prática.
+
+### Avaliação curricular honesta
+
+O catálogo **não é suficiente, sozinho, para formar um estagiário pronto para trabalhar sem acompanhamento**. Ele funciona como orientação inicial e biblioteca de apoio. A maior parte do conteúdo é introdutória e há lacunas importantes em projetos acompanhados, JavaScript no navegador, testes implementados, autenticação, persistência real, publicação e colaboração em um repositório de equipe.
+
+Ordem recomendada, com pré-requisitos indicados também na página de cada trilha:
+
+1. Fundamentos da Web.
+2. Node.js & TypeScript — estude primeiro a parte de JavaScript; avance para TypeScript depois.
+3. Front-end na prática.
+4. Back-end & APIs.
+5. Banco de Dados & ORM.
+6. NestJS, Testes & Segurança.
+
+As trilhas de Front-end (3 aulas contando o exercício), Banco de Dados (3) e NestJS/Testes/Segurança (4) são **visões introdutórias**, não cursos completos nessas áreas. Os roteiros autorais propõem atividades e critérios de revisão, mas não substituem implementar, testar, publicar e receber feedback em um projeto real. Para evoluir como estagiário, complemente o estudo com tarefas pequenas de um repositório de prática e revisão frequente de uma pessoa mentora.
 
 ### Links cadastrados
 
@@ -111,7 +125,7 @@ Todo o catálogo está em `assets/js/data.js`. O fluxo resumido:
 
 Validação rápida:
 
-```powershell
+```bash
 node -e "global.window=global; require('./assets/js/data.js'); console.log(window.CURSOS_WEB.validar())"
 ```
 
@@ -131,9 +145,10 @@ O resultado esperado é `[]`. A validação também roda automaticamente no cons
 
 - A playlist de HTML/CSS do Guanabara é a base recomendada antes de React e está expandida em 41 aulas de vídeo.
 - As playlists de JS/Node e TypeScript foram expandidas em aulas de vídeo para que cada conteúdo apareça na lista de módulos, com progresso individual.
+- Foram adicionados seis roteiros próprios de prática: página responsiva, interface com React, API, aplicação de terminal em Node.js, planejamento de testes e modelagem relacional.
 - O curso de MySQL foi mantido como fundamento de SQL e modelagem. O stack principal do time usa PostgreSQL/psql; a própria aula exibe uma nota explicativa.
-- A aula de testes é conceitual e cobre o que é cada tipo (unitário, integração, E2E) e quando cada um importa, sem exigir profundidade prematura.
-- Títulos de vídeos são descritivos e podem ser ajustados sem afetar o progresso.
+- A ordem das aulas complementares de arrays em JavaScript agora vem antes do encerramento do curso. No TypeScript, o episódio `Extract` vem antes de `NonNullable`, seguindo a numeração dos episódios.
+- Corrigidos os erros de digitação "Passos Inicias" → "Passos Iniciais" e "concact" → "concat". IDs, links e chaves de progresso das aulas existentes foram mantidos.
 
 ## Skill para outras IAs
 
