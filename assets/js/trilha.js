@@ -68,6 +68,7 @@
     descricao: document.getElementById("curso-descricao"),
     meta: document.getElementById("curso-meta"),
     tags: document.getElementById("curso-tags"),
+    jornada: document.getElementById("curso-jornada"),
     pct: document.getElementById("curso-pct"),
     barra: document.getElementById("curso-barra"),
     progressoTexto: document.getElementById("curso-progresso-texto"),
@@ -108,6 +109,27 @@
   el.tags.innerHTML = (trilha.tags || [])
     .map((tag) => `<span class="tag">${UI.escapar(tag)}</span>`)
     .join("");
+
+  if (trilha.jornada) {
+    const prerequisitos = (trilha.jornada.prerequisitos || [])
+      .map((id) => dados.obterTrilha(id))
+      .filter(Boolean)
+      .map((item) => item.titulo);
+    const prerequisitosHtml = prerequisitos.length
+      ? `<p><strong>Estude antes:</strong> ${prerequisitos.map(UI.escapar).join(" · ")}</p>`
+      : '<p><strong>Estude antes:</strong> Não há pré-requisito neste catálogo.</p>';
+
+    el.jornada.innerHTML = `
+      <div class="jornada-titulo">
+        <span>Etapa ${UI.escapar(trilha.jornada.ordem)}</span>
+        <strong>${UI.escapar(trilha.jornada.etapa)}</strong>
+      </div>
+      ${prerequisitosHtml}
+      <p><strong>Objetivo:</strong> ${UI.escapar(trilha.jornada.foco)}</p>
+      <p class="jornada-limite"><strong>Limite do conteúdo:</strong> ${UI.escapar(trilha.jornada.limite)}</p>
+    `;
+    el.jornada.hidden = false;
+  }
 
   el.hero.hidden = false;
   el.layout.hidden = false;
@@ -161,24 +183,25 @@
           .join("");
 
         return `
-          <section class="modulo" data-modulo-bloco="${UI.escapar(modulo.id)}">
-            <header class="modulo-topo">
+          <details class="modulo" data-modulo-bloco="${UI.escapar(modulo.id)}">
+            <summary class="modulo-topo">
               <span class="modulo-numero">${String(indice + 1).padStart(2, "0")}</span>
-              <div class="modulo-titulo">
-                <h3>${UI.escapar(modulo.titulo)}</h3>
-                <p>${UI.escapar(modulo.descricao || "")}</p>
-              </div>
-            </header>
-
-            <div class="modulo-progresso">
-              <div class="barra" aria-hidden="true">
-                <span style="width: ${progresso.percentual}%"></span>
-              </div>
-              <span data-mod-texto>${progresso.concluidas}/${progresso.total}</span>
-            </div>
+              <span class="modulo-cabecalho">
+                <span class="modulo-titulo">
+                  <strong>${UI.escapar(modulo.titulo)}</strong>
+                  <span>${UI.escapar(modulo.descricao || "")}</span>
+                </span>
+                <span class="modulo-progresso">
+                  <span class="barra" aria-hidden="true">
+                    <span style="width: ${progresso.percentual}%"></span>
+                  </span>
+                  <span data-mod-texto>${progresso.concluidas}/${progresso.total}</span>
+                </span>
+              </span>
+            </summary>
 
             <ol class="lista-aulas">${aulasHtml}</ol>
-          </section>
+          </details>
         `;
       })
       .join("");
@@ -354,6 +377,10 @@
     if (!atual) return;
 
     const { modulo, aula } = atual;
+    const moduloAtivo = document.querySelectorAll("[data-modulo-bloco]");
+    moduloAtivo.forEach((bloco) => {
+      if (bloco.dataset.moduloBloco === modulo.id) bloco.open = true;
+    });
     const tipo = UI.rotuloTipo(aula.tipo);
     const indiceAula = aulasPlanas.findIndex(
       (item) => item.modulo.id === modulo.id && item.aula.id === aula.id
