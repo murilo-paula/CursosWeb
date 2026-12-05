@@ -83,7 +83,7 @@ Texto aceita só `**negrito**` e `` `código` ``; **sem HTML** e sem itálico. `
 - **Trilha:** objeto completo em `trilhas`, com categoria válida, ícone existente e ≥1 módulo; home e filtros se atualizam sozinhos. `destaque: true` → selo "Comece aqui". `imagem` opcional aponta para um SVG em `assets/img/trilhas/` e vira o banner do card.
 - **Módulo:** inserir em `modulos`; a ordem do array define numeração e progresso.
 - **Vídeo:** `tipo:"video"`, `youtubeId` extraído de `youtu.be/ID`, `watch?v=ID`, `shorts/ID` ou `embed/ID`; `url` original e `canal`.
-- **Playlist:** `tipo:"playlist"`, `playlistId` = valor de `list=`, `url` completa; sem `youtubeId`.
+- **Playlist (legado):** prefira expandir em aulas `video`, uma por vídeo. Se for inevitável, use `tipo:"playlist"`, `playlistId` = valor de `list=` e `url` completa; sem `youtubeId`.
 - **Conceito:** `tipo:"conceito"`, `canal:"Cursos Web"`, blocos na ordem introdução → subtítulos → exemplos → tabela/código → destaque.
 - **Remover:** apagar o objeto e checar links estáticos; `fundamentos` é o destino dos CTAs de `index.html`.
 - **Texto/tags:** editar livremente (não afeta progresso). O filtro de tecnologia lê apenas `trilha.tags`.
