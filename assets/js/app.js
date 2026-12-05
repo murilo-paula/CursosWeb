@@ -34,6 +34,11 @@
   };
 
   let cards = [];
+  const trilhasOrdenadas = [...dados.trilhas].sort(
+    (a, b) =>
+      (a.jornada?.ordem || Number.MAX_SAFE_INTEGER) -
+      (b.jornada?.ordem || Number.MAX_SAFE_INTEGER)
+  );
 
   function pluralTrilhas(quantidade) {
     return `${quantidade} ${quantidade === 1 ? "trilha" : "trilhas"}`;
@@ -137,6 +142,11 @@
 
       <div class="card-conteudo">
         <div class="card-eyebrow">
+          ${
+            trilha.jornada
+              ? `<span class="card-etapa">Etapa ${trilha.jornada.ordem} · ${UI.escapar(trilha.jornada.etapa)}</span>`
+              : ""
+          }
           <span class="card-categoria">${UI.escapar(categoria ? categoria.nome : "Trilha")}</span>
           ${trilha.destaque ? '<span class="selo selo-destaque">Comece aqui</span>' : ""}
         </div>
@@ -169,7 +179,7 @@
 
   function renderizarCards() {
     grade.innerHTML = "";
-    cards = dados.trilhas.map((trilha) => {
+    cards = trilhasOrdenadas.map((trilha) => {
       const card = criarCard(trilha);
       grade.appendChild(card);
       return card;

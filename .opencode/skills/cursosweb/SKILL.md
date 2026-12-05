@@ -5,7 +5,7 @@ description: Regras para ler, validar e editar com segurança o catálogo estát
 
 # Cursos Web
 
-Plataforma estática PT-BR de trilhas gratuitas: 6 trilhas, 147 aulas. Sem framework, build, backend ou npm.
+Plataforma estática PT-BR de trilhas gratuitas: 6 trilhas, 153 aulas. Sem framework, build, backend ou npm.
 
 > **Regra nº 1:** catálogo é dado, não markup. Todo conteúdo fica em `assets/js/data.js`; nunca adicione aulas no HTML nem duplique dados.
 
@@ -42,7 +42,8 @@ node -e "global.window=global; require('./assets/js/data.js'); console.log(windo
 meta: { nome, versao, descricao, storageKey: "cursosweb:progresso:v1", atualizadoEm }
 categoria: { id, nome, descricao?, cor }
 trilha: { id, titulo, subtitulo?, descricao, categoriaId, nivel: "Iniciante"|"Intermediário"|"Avançado",
-          icone, imagem?, destaque: bool, tags: [2–6], modulos: [≥1] }
+          icone, imagem?, destaque: bool, jornada: { ordem, etapa, prerequisitos: [trilhaId], foco, limite },
+          tags: [2–6], modulos: [≥1] }
 modulo: { id, titulo, descricao?, aulas: [≥1] }
 aula: {
   id, titulo, tipo: "video"|"playlist"|"conceito",
@@ -80,7 +81,7 @@ Texto aceita só `**negrito**` e `` `código` ``; **sem HTML** e sem itálico. `
 
 ## Receitas
 
-- **Trilha:** objeto completo em `trilhas`, com categoria válida, ícone existente e ≥1 módulo; home e filtros se atualizam sozinhos. `destaque: true` → selo "Comece aqui". `imagem` opcional aponta para um SVG em `assets/img/trilhas/` e vira o banner do card.
+- **Trilha:** objeto completo em `trilhas`, com categoria válida, ícone existente e ≥1 módulo; home e filtros se atualizam sozinhos. `destaque: true` → selo "Comece aqui". `imagem` opcional aponta para um SVG em `assets/img/trilhas/` e vira o banner do card. `jornada` informa ordem, etapa, pré-requisitos, foco e limites do conteúdo; mantenha pré-requisitos como IDs válidos e descreva o escopo sem prometer domínio profissional.
 - **Módulo:** inserir em `modulos`; a ordem do array define numeração e progresso.
 - **Vídeo:** `tipo:"video"`, `youtubeId` extraído de `youtu.be/ID`, `watch?v=ID`, `shorts/ID` ou `embed/ID`; `url` original e `canal`.
 - **Playlist (legado):** prefira expandir em aulas `video`, uma por vídeo. Se for inevitável, use `tipo:"playlist"`, `playlistId` = valor de `list=` e `url` completa; sem `youtubeId`.
@@ -94,7 +95,8 @@ Texto aceita só `**negrito**` e `` `código` ``; **sem HTML** e sem itálico. `
 - Escape todo texto do catálogo em `innerHTML` com `UI.escapar`/`UI.formatarTexto`; proibido `eval`, HTML cru e `document.write`.
 - Sem dependências novas; externo apenas Google Fonts e YouTube (`youtube-nocookie.com`).
 - Reutilize tokens CSS (`--primaria`, `--texto`, `--borda`, `--raio-*`, `--texto-*`, `--esp-*`) e classes (`.botao*`, `.card-trilha`, `.barra`, `.tag`, `.selo*`, `.chip`). Não crie sistema visual paralelo nem edite CSS para resolver problema de dado.
-- Cards são gerados em `app.js`; não crie markup de card no HTML.
+- Cards são gerados em `app.js`; não crie markup de card no HTML. A ordem visual da home segue `jornada.ordem`.
+- Módulos da trilha usam `<details>/<summary>` nativos: a seleção de uma aula deve abrir o módulo correspondente e o foco do teclado precisa permanecer visível.
 - Ícones: `compass, layout, server, terminal, shield, database, play, book, check, arrow-right, arrow-left, search, external, clock, sparkles, git-branch, users, layers, target` via `UI.icone(nome)` ou `data-icone`.
 - Tom direto e didático, PT-BR, sem emojis; explique siglas na primeira aparição.
 
@@ -113,7 +115,7 @@ Texto aceita só `**negrito**` e `` `código` ``; **sem HTML** e sem itálico. `
 - [ ] `CURSOS_WEB.validar()` → `[]`; console limpo.
 - [ ] Home: contagem, cards, busca, filtros de categoria/tecnologia e estado vazio.
 - [ ] Progresso: marcar/desmarcar, recarregar, barras e "Continue de onde parou".
-- [ ] Trilha: player/playlist/conceito, "Aula X de Y", "Abrir no YouTube", próxima aula, atalho de módulos no mobile e deep link.
+- [ ] Trilha: player/playlist/conceito, orientação/pré-requisitos da jornada, módulos expansíveis, selecionar aula abre o módulo, "Aula X de Y", "Abrir no YouTube", próxima aula, atalho de módulos no mobile e deep link.
 - [ ] Mobile ~390px e desktop ~1000–1280px sem overflow.
 - [ ] Sem placeholder ou link quebrado; README/skill atualizados se a arquitetura mudou.
 
