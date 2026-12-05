@@ -68,14 +68,14 @@ cursosWeb/
 
 | Trilha | Módulos | Aulas | Destaques |
 | --- | --- | --- | --- |
-| Fundamentos da Web | 4 | 5 | Playlist HTML/CSS do Guanabara, Git/GitHub, GitFlow, conteúdo sobre web/APIs/HTTP e IA |
+| Fundamentos da Web | 4 | 45 | 41 vídeos de HTML/CSS do Guanabara, Git/GitHub, GitFlow, conteúdo sobre web/APIs/HTTP e IA |
 | Front-end na prática | 2 | 2 | React do zero e Tailwind CSS |
 | Back-end & APIs | 3 | 6 | Gerenciador de pacotes, API, HTTP, verbos, documentação e caminho de uma requisição |
-| Node.js & TypeScript | 2 | 5 | Node.js, playlists de JS/Node e TypeScript (aulas + playlist) |
+| Node.js & TypeScript | 2 | 89 | Node.js, 43 vídeos de JS/Node e 43 de TypeScript |
 | NestJS, Testes & Segurança | 3 | 3 | NestJS, segurança e aula conceitual de testes unitário/integração/E2E |
 | Banco de Dados & ORM | 2 | 2 | Prisma ORM e curso de MySQL com nota sobre PostgreSQL/psql |
 
-Total inicial: **6 trilhas, 16 módulos e 23 aulas**.
+Total atual: **6 trilhas, 16 módulos e 147 aulas**.
 
 ### Links cadastrados
 
@@ -89,13 +89,13 @@ Total inicial: **6 trilhas, 16 módulos e 23 aulas**.
 - Verbos HTTP — https://youtu.be/XNWcDodB8ys
 - Documentação de API — https://youtu.be/3nl9AzttzBQ
 - Node.js — https://youtu.be/k-cHApRy6EY
-- JS e Node (playlist) — https://www.youtube.com/watch?v=lQAJ-T1QTYc&list=PL9tY_tDo_Q0C0hs1aGgtJbEH1EBlyzZdG
-- TypeScript — aulas 1 e 2 + playlist
+- JS e Node (playlist de origem, 43 vídeos) — https://www.youtube.com/watch?v=lQAJ-T1QTYc&list=PL9tY_tDo_Q0C0hs1aGgtJbEH1EBlyzZdG
+- TypeScript — aulas 1 e 2 + 43 vídeos da playlist de origem
 - NestJS — https://youtu.be/ju983eSUw-8
 - Segurança — https://youtu.be/aGVN6aHKkE0
 - Prisma ORM — https://youtu.be/x39vqeBTUmE
 - MySQL — https://youtu.be/Ofktsne-utM
-- HTML5 e CSS3 (Guanabara) — https://www.youtube.com/playlist?list=PLHz_AreHm4dkZ9-atkcmcBaMZdmLHft8n
+- HTML5 e CSS3 (playlist de origem, 41 vídeos) — https://www.youtube.com/playlist?list=PLHz_AreHm4dkZ9-atkcmcBaMZdmLHft8n
 
 ## Como adicionar ou editar conteúdo
 
@@ -105,7 +105,7 @@ Todo o catálogo está em `assets/js/data.js`. O fluxo resumido:
 2. Localize a trilha/módulo/aula.
 3. Adicione o objeto seguindo o schema (trilha → módulos → aulas).
 4. Para vídeos, informe `tipo: "video"`, `youtubeId` e `url`.
-5. Para playlists, informe `tipo: "playlist"`, `playlistId` e `url`.
+5. Para playlists, prefira expandir em aulas de vídeo (uma por vídeo). O tipo `"playlist"` continua válido para casos excepcionais.
 6. Para conteúdo próprio, informe `tipo: "conceito"` e `conteudo: []`.
 7. Rode a validação e teste no navegador.
 
@@ -129,7 +129,8 @@ O resultado esperado é `[]`. A validação também roda automaticamente no cons
 
 ## Observações de conteúdo
 
-- A playlist de HTML/CSS do Guanabara é a base recomendada antes de React.
+- A playlist de HTML/CSS do Guanabara é a base recomendada antes de React e está expandida em 41 aulas de vídeo.
+- As playlists de JS/Node e TypeScript foram expandidas em aulas de vídeo para que cada conteúdo apareça na lista de módulos, com progresso individual.
 - O curso de MySQL foi mantido como fundamento de SQL e modelagem. O stack principal do time usa PostgreSQL/psql; a própria aula exibe uma nota explicativa.
 - A aula de testes é conceitual e cobre o que é cada tipo (unitário, integração, E2E) e quando cada um importa, sem exigir profundidade prematura.
 - Títulos de vídeos são descritivos e podem ser ajustados sem afetar o progresso.
